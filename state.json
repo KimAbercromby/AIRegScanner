@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-11-29T15:58:36.538Z",
+  "last_run": "2026-11-30T19:55:02.190Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -5355,10 +5355,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-2004::effect-83f13f9bfb2b4a35": {
-      "hash": "1621978249039cef",
+      "hash": "9ba2b678c53304cd",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -19804,10 +19804,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-2a4a5b4bd7a461b6": {
-      "hash": "7097eff127f8a7b4",
+      "hash": "67ca4259af0e4753",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -19876,10 +19876,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-e18b29e56e69a43c": {
-      "hash": "71c67a1e319b8189",
+      "hash": "2683e4e868a2c026",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -20068,10 +20068,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-57aed0efc8029577": {
-      "hash": "06d6f50a6160a546",
+      "hash": "b5e78c2b77341e2c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -20268,74 +20268,74 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-37ed1abd17820d84": {
-      "hash": "6588c5fb51e0f4d2",
+      "hash": "ef222ecfdb5a215e",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-b90d02e3d0021ba0": {
-      "hash": "21a7d67a6f78b631",
+      "hash": "6af190a129df13b7",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-28321d0841efc0fe": {
-      "hash": "8edfc4bed8c8ec98",
+      "hash": "b3911c01e035b48c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-022e27299e7d5122": {
-      "hash": "705c3de4428508cd",
+      "hash": "edb78a01b397761c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-2368f049802499ce": {
-      "hash": "e04453ab4f577240",
+      "hash": "4f3728703522ef08",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-754c1a3bacad7d7b": {
-      "hash": "0b4639cde1c72e90",
+      "hash": "ab0f5d772e946864",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-408181af925e2280": {
-      "hash": "053ec16d3aa5c93b",
+      "hash": "d6e8d1c887d82bf8",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-26fd1a004ba1939f": {
-      "hash": "b8c618b18d1dcd93",
+      "hash": "d0ba12b7d4139c11",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-4c7edb4b0139811e": {
-      "hash": "8f8b2bdd52497820",
+      "hash": "a0eb30f956b7a504",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -20380,50 +20380,50 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-7911e1a57b303b40": {
-      "hash": "3c1c5d6235369130",
+      "hash": "51d5f675e251df5b",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-1b3672bb079437f7": {
-      "hash": "bf314944b978b075",
+      "hash": "d6d51841b1227a4a",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-a8d63b58bbe38f4c": {
-      "hash": "579841703b977b43",
+      "hash": "2e5465fc9acbebed",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-fc3025ffba118936": {
-      "hash": "4b91c4d54458877c",
+      "hash": "176deb181212da8e",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-23ac9da8ded22779": {
-      "hash": "42989fdbc78f1d07",
+      "hash": "a2a1f9c4de9e21c5",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-cdpa-1988::effect-151508fe033a36d0": {
-      "hash": "ecb641a1e8b9e354",
+      "hash": "56bd03367ccfabf9",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -40618,18 +40618,18 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1257": {
-      "hash": "c9a7a769d25d6cdf",
+      "hash": "93f5a1c43c75fb60",
       "body": null,
       "first_seen": "2026-11-27T17:11:08.130Z",
-      "last_changed": "2026-11-27T17:11:08.130Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1252": {
-      "hash": "5d4b01a5e8fd3c8b",
+      "hash": "a88c40ae100c71e3",
       "body": null,
       "first_seen": "2026-11-27T17:11:08.130Z",
-      "last_changed": "2026-11-27T17:11:08.130Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -40690,10 +40690,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/ssi/2026/287/pdfs/ssics_20260287_en_001.pdf": {
-      "hash": "fe5aa99afd0fd569",
+      "hash": "e853deab2ce86b01",
       "body": null,
       "first_seen": "2026-11-27T17:11:08.130Z",
-      "last_changed": "2026-11-27T17:11:08.130Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -40702,6 +40702,830 @@
       "body": null,
       "first_seen": "2026-11-27T17:11:08.130Z",
       "last_changed": "2026-11-27T17:11:08.130Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1255": {
+      "hash": "77c462b6b245fedb",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1250": {
+      "hash": "37a0675923082f4f",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1248": {
+      "hash": "a4ce28cab8d97179",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/206": {
+      "hash": "7e883706a9dce4d8",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1249": {
+      "hash": "d5e9f98d4a65d040",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/205": {
+      "hash": "c1e8a5df97cc4aac",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/204": {
+      "hash": "10ceee573583447d",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1253": {
+      "hash": "ddbdde40e2eeff08",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1246": {
+      "hash": "021ea53923915187",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/uksi/2026/1149/pdfs/uksics_20261149_en_001.pdf": {
+      "hash": "42539b3842dc16f2",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/overhauling-the-local-audit-system-from-strategy-to-delivery": {
+      "hash": "48109c022ead4a14",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/addressing-the-local-audit-backlog-in-england-non-compliance-lists": {
+      "hash": "c21d5b181d3de73a",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/consultations/local-audit-account-publication-requirements-and-psaa-surplus-funds": {
+      "hash": "c115babbb1c0ccc0",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/consultations/proposal-to-abolish-the-local-government-transparency-code": {
+      "hash": "6bfa53c03736503f",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/news/social-tenants-get-stronger-protections-from-unsafe-homes": {
+      "hash": "788b60f8543a4668",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/consultations/fire-risk-assessors-profession": {
+      "hash": "32dd2771172370ca",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/pre-action-protocol-for-housing-conditions-claims-guidance-for-tenants": {
+      "hash": "74c88a4e87ee7d39",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords": {
+      "hash": "facc7bcb73fecf34",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/awaabs-law-guidance-for-tenants-in-social-housing": {
+      "hash": "6f59eacf6e811307",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/calls-for-evidence/housing-disrepair-claims": {
+      "hash": "79c64383a651c1ff",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance": {
+      "hash": "6567ec7a4e3d4513",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-df4593ba6b686ec8": {
+      "hash": "5d4c4df4d104e4bb",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-7d13153c9bbe2d1c": {
+      "hash": "5d4c4df4d104e4bb",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-d5a2f60d80aa06e5": {
+      "hash": "1427188ba7405f1a",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-8010893501234fd0": {
+      "hash": "d7910285d88773aa",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-540c114c8dad14d8": {
+      "hash": "f39a7c0d49bf5abc",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-095b46c9c81f27c2": {
+      "hash": "400bc98dd2e9eed5",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-df2a8f4d18ef4f46": {
+      "hash": "1427188ba7405f1a",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-b266f7ee8dd1a8e1": {
+      "hash": "206de72900d6c6aa",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-1dc113a359dd3247": {
+      "hash": "cd1588c2086a1735",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-9b5a4948a58e9e69": {
+      "hash": "015dfc398b20c06c",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-195b0f534a56a1e7": {
+      "hash": "a3f939faa8748b2a",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-a043731637c1d01a": {
+      "hash": "1876a2571ba80cd9",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-71321e6f55bccbbf": {
+      "hash": "6e5c07676378ad27",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-fd5109123cd75ffa": {
+      "hash": "e01fd6a5afbaf7b6",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-c42545c1ee2264c9": {
+      "hash": "ab37a12997731e1b",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-9e0974f22de3cd75": {
+      "hash": "b2e4ad2b511e0c15",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-b96ba74c9ac6a80d": {
+      "hash": "c8eb37c73d335ea3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-2150dd20d970066d": {
+      "hash": "99e2834705feac90",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-aa04f4964e2ec7fc": {
+      "hash": "15587a296805f3f5",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-81d665ac0eb59094": {
+      "hash": "5a263d6fdcafdf9b",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-e0560c2b940b9f4d": {
+      "hash": "26861c6375e23e08",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-57386d3602fcb9e5": {
+      "hash": "cc0acbbd00e9726d",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-712a1e64b647c8e3": {
+      "hash": "51d5f675e251df5b",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-992656a2f1df0978": {
+      "hash": "d6d51841b1227a4a",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-63eb5e56abd76969": {
+      "hash": "1e21774c21ff97c0",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-7924419f01300c42": {
+      "hash": "862c43302524f00f",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-8e3a1435b5631677": {
+      "hash": "862c43302524f00f",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-de2c250e88ff8a9e": {
+      "hash": "bfd9b63cd900df40",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-3d9c0702553b69cb": {
+      "hash": "18f1382debab2699",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-a245e08bfd284f8c": {
+      "hash": "845e1b4cf6b5cab6",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-d20cede60580f25d": {
+      "hash": "6948a07180df2ccd",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-c315a2343a19a6ab": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-c452a7dd730c1924": {
+      "hash": "3af2b17530db277c",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-e487814b30307a62": {
+      "hash": "f4aaa94e7607c786",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-6179aad21cc49a5f": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-e68b0597a0e9c49f": {
+      "hash": "f12669be75da8a50",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-6965882d13774216": {
+      "hash": "c9849a7b05103124",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-90df48974f255aed": {
+      "hash": "25d40e96ed446245",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-fb5bc337012c6898": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-316bb65594a95add": {
+      "hash": "f12669be75da8a50",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-80f78f457de3a5a1": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-32b6f7bfac967009": {
+      "hash": "f12669be75da8a50",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-ce2d63b6f67c8c37": {
+      "hash": "f12669be75da8a50",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-270915cf889ad3fe": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-b2769508632ffcab": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-796305cfe5f9397b": {
+      "hash": "bf4e831dd53119e6",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-30f5ded44315998f": {
+      "hash": "bf4e831dd53119e6",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-bb11b1778823bfa9": {
+      "hash": "71d6769eeb05cd7d",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-3961f2e5f98c7d3a": {
+      "hash": "2abff7b4ef98b3f4",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-7de817490ea6df06": {
+      "hash": "2abff7b4ef98b3f4",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-b5de50813191d3e2": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-79e8330cf219870d": {
+      "hash": "fc534b878e525a3f",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-ae1bdf367d4ba95e": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-1363304b7840a818": {
+      "hash": "fc534b878e525a3f",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-f64d1511652b3ca3": {
+      "hash": "2abff7b4ef98b3f4",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-1ef44dc94af6793c": {
+      "hash": "b3a648c333598dcc",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-0be03d89fb2b9a3b": {
+      "hash": "b3a648c333598dcc",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-a478aa5093170a79": {
+      "hash": "bf4e831dd53119e6",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-402ea886806584c2": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-76e25881fb910378": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-a0f04aab3308b5e1": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-c3ec46247f03694b": {
+      "hash": "2abff7b4ef98b3f4",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-67cc927b0df54214": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-f0451ef781f9c678": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-ac7a49b6a2e739a1": {
+      "hash": "25d40e96ed446245",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-09f2d19dc97ad297": {
+      "hash": "25d40e96ed446245",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-b52c05bafb04de48": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-92deb47e89ffa98d": {
+      "hash": "25d40e96ed446245",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-8c33137ad47ba5b9": {
+      "hash": "25d40e96ed446245",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-6a5cbae57ffcc6a7": {
+      "hash": "56bb7290ae3e9e3e",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-f89aade78996074a": {
+      "hash": "a2b0fcc81b995590",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-ced4250182b5c76b": {
+      "hash": "2abff7b4ef98b3f4",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-8eaae985ec4688d8": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-80530816c1ce6a8b": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-9da1bd59cbd82906": {
+      "hash": "16ac77b9744d722e",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-f4bb8ec956cb15c4": {
+      "hash": "53b706fd242c5889",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-3b1bb1cf9e02ca98": {
+      "hash": "713dd6ce3f1bd78d",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-ee05c1bac168d7ad": {
+      "hash": "d3947b85cd4bf194",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-9811ef1d994e23e6": {
+      "hash": "03f6e1dbec20d1a3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-0b62961c22240508": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-5f434873ed7b3dcf": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-cdpa-1988::effect-3fbf4e2933b28188": {
+      "hash": "5e7ced6bd23cffb3",
+      "body": null,
+      "first_seen": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-11-30T19:55:02.190Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     }

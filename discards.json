@@ -2,1633 +2,6 @@
   "note": "Items considered and rejected by the relevance gate. Retained so the gate can be audited.",
   "entries": [
     {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "legislation-new",
-      "title": "The Collective Investment Schemes (Amendment etc.) (EU Exit) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1183/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "legislation-new",
-      "title": "The County Courts (Financial Limits) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/187/2026-11-09",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "legislation-new",
-      "title": "The County Court (Amendment) Rules (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/188/2026-11-09",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "legislation-new",
-      "title": "The Universal Credit, Personal Independence Payment, Jobseeker’s Allowance and Employment and Support Allowance (Claims and Payments) (Amendment No. 2) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/186/2026-11-09",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "UK government response to the UK Covid-19 Inquiry Module 4 report",
-      "url": "https://www.gov.uk/government/publications/uk-government-response-to-the-uk-covid-19-inquiry-module-4-report",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "UK government response to the UK Covid-19 Inquiry Module 3 report",
-      "url": "https://www.gov.uk/government/publications/uk-government-response-to-the-uk-covid-19-inquiry-module-3-report",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "govuk-mhclg",
-      "title": "Urgent Crown Development application: MOD Bicester (Site A)",
-      "url": "https://www.gov.uk/guidance/urgent-crown-development-application-mod-bicester-site-a",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "govuk-mhclg",
-      "title": "Sanctuary schemes: a toolkit for councils",
-      "url": "https://www.gov.uk/government/publications/sanctuary-schemes-a-toolkit-for-councils",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "guidance",
-          "local authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-gds-ai",
-      "title": "Update from the GDS Responsible AI Advisory Panel   ",
-      "url": "https://gds.blog.gov.uk/2026/06/18/update-from-the-gds-responsible-ai-advisory-panel/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-gds-ai",
-      "title": "What we learned from the Prime Minister’s AI Exemplars programme – and how it is shaping the next phase ",
-      "url": "https://gds.blog.gov.uk/2026/06/11/what-we-learned-from-the-prime-ministers-ai-exemplars-programme-and-how-it-is-shaping-the-next-phase/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-gds-ai",
-      "title": "Data maturity: the foundation for AI ready public sector data",
-      "url": "https://gds.blog.gov.uk/2026/06/04/data-maturity-the-foundation-for-ai-ready-public-sector-data/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-gds-ai",
-      "title": "Answers in seconds, 24/7: GOV.UK Chat launches in the GOV.UK app",
-      "url": "https://gds.blog.gov.uk/2026/05/14/gov-uk-chat-launches/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Continuing to drive responsible adoption of technology",
-      "url": "https://rtau.blog.gov.uk/2025/01/22/continuing-to-drive-responsible-adoption-of-technology/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Privacy-Preserving Federated Learning – Future Challenges and Opportunities ",
-      "url": "https://rtau.blog.gov.uk/2024/12/18/privacy-preserving-federated-learning-future-challenges-and-opportunities/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Data protection considerations for implementing federated learning – a regulator’s perspective",
-      "url": "https://rtau.blog.gov.uk/2024/11/28/data-protection-considerations-for-implementing-federated-learning-a-regulators-perspective/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Introducing the Model for Responsible Innovation",
-      "url": "https://rtau.blog.gov.uk/2024/11/21/introducing-the-model-for-responsible-innovation/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Data Pipeline Challenges of Privacy-Preserving Federated Learning",
-      "url": "https://rtau.blog.gov.uk/2024/11/11/data-pipeline-challenges-of-privacy-preserving-federated-learning/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Scalability Challenges in Privacy-Preserving Federated Learning",
-      "url": "https://rtau.blog.gov.uk/2024/10/08/scalability-challenges-in-privacy-preserving-federated-learning/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Implementation Challenges in Privacy-Preserving Federated Learning",
-      "url": "https://rtau.blog.gov.uk/2024/08/21/implementation-challenges-in-privacy-preserving-federated-learning/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Protecting Trained Models in Privacy-Preserving Federated Learning",
-      "url": "https://rtau.blog.gov.uk/2024/07/15/protecting-trained-models-in-privacy-preserving-federated-learning/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Data protection in a borderless digital landscape",
-      "url": "https://rtau.blog.gov.uk/2024/05/24/data-protection-in-a-borderless-digital-landscape/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-15T08:03:39.248Z",
-      "source_id": "news-rtau",
-      "title": "Input privacy for vertical federated learning",
-      "url": "https://rtau.blog.gov.uk/2024/05/02/input-privacy-for-vertical-federated-learning/",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-16T16:42:35.149Z",
-      "source_id": "legislation-new",
-      "title": "The Statement of Trade Union Rights Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1193/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-16T16:42:35.149Z",
-      "source_id": "legislation-new",
-      "title": "The Network Rail (Tackley Level Crossing) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1189/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-16T16:42:35.149Z",
-      "source_id": "legislation-new",
-      "title": "The Parking Places (Disabled Persons’ Vehicles) (Amendment No. 5) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/189/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-16T16:42:35.149Z",
-      "source_id": "legislation-new",
-      "title": "The Air Navigation (Restriction of Flying) (Preston, Lancashire) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1173/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-16T16:42:35.149Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "AI Champions’ AI Adoption Plans",
-      "url": "https://www.gov.uk/government/publications/ai-champions-ai-adoption-plans",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-16T16:42:35.149Z",
-      "source_id": "govuk-mhclg",
-      "title": "Urgent Crown Development application: MOD Bicester (Site A)",
-      "url": "https://www.gov.uk/guidance/urgent-crown-development-application-mod-bicester-site-a",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-16T16:42:35.149Z",
-      "source_id": "govuk-dsit-legacy",
-      "title": "AI Champions’ AI Adoption Plans",
-      "url": "https://www.gov.uk/government/publications/ai-champions-ai-adoption-plans",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "legislation-new",
-      "title": "The Bank Levy (Definitions and Amendments) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1206/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "legislation-new",
-      "title": "The Critical Third Parties (Designation) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1203/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "legislation-new",
-      "title": "The Human Rights Act 1998 (Remedial) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1205/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "legislation-new",
-      "title": "The Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1196/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation",
-          "safety",
-          "standard"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "legislation-new",
-      "title": "The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1195/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "law",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "legislation-new",
-      "title": "The Border Security, Asylum and Immigration Act 2025 (Specified Purposes Related to Policing) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1194/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation",
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "legislation-new",
-      "title": "The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/341/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "govuk-mhclg",
-      "title": "Worcestershire: Local government reorganisation",
-      "url": "https://www.gov.uk/government/collections/worcestershire-local-government-reorganisation",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local government"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "govuk-mhclg",
-      "title": "Warwickshire: Local government reorganisation",
-      "url": "https://www.gov.uk/government/collections/warwickshire-local-government-reorganisation",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local government"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "govuk-mhclg",
-      "title": "Gloucestershire: Local government reorganisation",
-      "url": "https://www.gov.uk/government/collections/gloucestershire-local-government-reorganisation",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local government"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "govuk-mhclg",
-      "title": "Affordable Homes Programme 2021-26 evaluation - survey of residents follow up: privacy notice",
-      "url": "https://www.gov.uk/government/publications/affordable-homes-programme-2021-26-evaluation-survey-of-residents-follow-up-privacy-notice",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-17T16:39:06.645Z",
-      "source_id": "govuk-mhclg",
-      "title": "Community and Engagement Survey 2025/26: summary report",
-      "url": "https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-summary-report",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "legislation-new",
-      "title": "The Value Added Tax (Distance Selling) (Amendments) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1204/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "legislation-new",
-      "title": "The Air Navigation (Restriction of Flying) (Specified Area) (Restricted Area EGR160) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1210/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "legislation-new",
-      "title": "The Government Resources and Accounts (Northern Ireland) Act 2001 (Estimates and Accounts) (Designation of Bodies) (Amendment) Order 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/192/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "legislation-new",
-      "title": "The Online Safety Act 2023 (Commencement No. 8) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1201/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation",
-          "safety"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "legislation-new",
-      "title": "The Rehabilitation of Offenders (Exceptions) (Amendment No. 2) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/191/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "legislation-new",
-      "title": "The Police Act 1997 (Criminal Records) (Amendment No. 2) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/190/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "legislation-new",
-      "title": "The Railways (Interoperability in Northern Ireland) (Convention on International Carriage by Rail) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1197/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "UK-EU Summit package - factsheet and mythbuster",
-      "url": "https://www.gov.uk/government/news/uk-eu-summit-package-factsheet-and-mythbuster",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "govuk-mhclg",
-      "title": "Aggregate minerals survey for Great Britain, 2023",
-      "url": "https://www.gov.uk/government/publications/aggregate-minerals-survey-for-great-britain-2023",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "govuk-mhclg",
-      "title": "Intergovernmental Relations",
-      "url": "https://www.gov.uk/government/collections/intergovernmental-relations",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "govuk-mhclg",
-      "title": "Construction Products Reform White Paper",
-      "url": "https://www.gov.uk/government/consultations/construction-products-reform-white-paper",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "govuk-mhclg",
-      "title": "General Safety Requirement for Construction Products",
-      "url": "https://www.gov.uk/government/consultations/general-safety-requirement-for-construction-products",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "safety"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "govuk-mhclg",
-      "title": "Data standard for planning applications",
-      "url": "https://www.gov.uk/government/consultations/data-standard-for-planning-applications",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "standard"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "govuk-mhclg",
-      "title": "Council Taxbase statistics",
-      "url": "https://www.gov.uk/government/collections/council-taxbase-statistics",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "govuk-mhclg",
-      "title": "National non-domestic rates collected by councils in England: forecast 2026 to 2027",
-      "url": "https://www.gov.uk/government/statistics/national-non-domestic-rates-collected-by-councils-in-england-forecast-2026-to-2027",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Tower Hamlets (25 020 241)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-020-241",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "Tameside Metropolitan Borough Council (25 020 817)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-020-817",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Harrow (25 010 334)",
-      "url": "https://www.lgo.org.uk/decisions/housing/private-housing/25-010-334",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "Harborough District Council (25 031 322)",
-      "url": "https://www.lgo.org.uk/decisions/housing/private-housing/25-031-322",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "Kirklees Metropolitan Borough Council (25 024 710)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-024-710",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Waltham Forest (25 024 800)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-024-800",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "Royal Borough of Greenwich (25 025 326)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-025-326",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Hammersmith & Fulham (26 019 057)",
-      "url": "https://www.lgo.org.uk/decisions/housing/council-house-sales-and-leaseholders/26-019-057",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Camden (26 019 108)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/26-019-108",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-housing",
-      "title": "Liverpool City Council (25 017 493)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-017-493",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "London Borough of Bexley (25 022 550)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-022-550",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "City of Doncaster Council (25 023 267)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-023-267",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Bupa Care Homes (BNH) Limited (26 002 631)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/other/26-002-631",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Advinia Care Homes Limited (25 024 199)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/residential-care/25-024-199",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Tameside Metropolitan Borough Council (25 025 543)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-025-543",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Oxfordshire County Council (25 025 647)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-025-647",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "London Borough of Lambeth (25 026 219)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/direct-payments/25-026-219",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Kent County Council (25 026 438)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/disabled-facilities-grants/25-026-438",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Barnsley Metropolitan Borough Council (25 026 664)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/safeguarding/25-026-664",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Gloucestershire County Council (25 028 126)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-028-126",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Southampton City Council (25 023 196)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/25-023-196",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Surrey County Council (26 003 881)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-003-881",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Sandwell Metropolitan Borough Council (26 013 416)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-013-416",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Warwickshire County Council (26 017 624)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-017-624",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Cornwall Council (26 017 641)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/26-017-641",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Lincolnshire County Council (26 019 059)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/26-019-059",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Stockport Metropolitan Borough Council (25 020 282)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-020-282",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Essex County Council (25 029 382)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-029-382",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Wirral Metropolitan Borough Council (25 031 577)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/25-031-577",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "London Borough of Havering (26 001 134)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-001-134",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "London Borough of Bromley (25 019 128)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-019-128",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "Sheffield City Council (25 019 546)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-019-546",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "Wirral Metropolitan Borough Council (25 006 333)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-006-333",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "Surrey County Council (25 013 884)",
-      "url": "https://www.lgo.org.uk/decisions/education/alternative-provision/25-013-884",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "Bury Metropolitan Borough Council (25 029 401)",
-      "url": "https://www.lgo.org.uk/decisions/education/alternative-provision/25-029-401",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "Essex County Council (25 025 852)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-025-852",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "Suffolk County Council (25 026 768)",
-      "url": "https://www.lgo.org.uk/decisions/education/school-transport/25-026-768",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "Sefton Metropolitan Borough Council (26 010 412)",
-      "url": "https://www.lgo.org.uk/decisions/education/school-admissions/26-010-412",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-education",
-      "title": "West Berkshire Council (25 018 734)",
-      "url": "https://www.lgo.org.uk/decisions/education/alternative-provision/25-018-734",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "Plymouth City Council (25 028 914)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-028-914",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "Milton Keynes Council (25 030 328)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-030-328",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Croydon (25 030 704)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-030-704",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "City of Bradford Metropolitan District Council (25 031 072)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-072",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "Stoke-on-Trent City Council (25 031 085)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-085",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Croydon (25 031 267)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-267",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "Rother District Council (26 005 094)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-005-094",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "Wigan Metropolitan Borough Council (26 017 921)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-017-921",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Bromley (25 028 460)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-028-460",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-18T16:08:11.464Z",
-      "source_id": "lgsco-benefits",
-      "title": "North Somerset Council (25 028 493)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-028-493",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "The Financial Services and Markets Act 2023 (Addition of Relevant Enactments) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1215/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "The Budget (Scotland) Act 2026 Amendment Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/346/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": null,
-      "url": "http://www.legislation.gov.uk/wsi/2026/136/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "The Scottish Languages Act 2025 (Commencement No. 3) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/342/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "The Air Departure Tax (Scotland) Act 2017 (Commencement No. 2) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/343/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "Act of Adjournal (Criminal Procedure Rules 1996 Amendment) (Criminal Justice Modernisation and Abusive Domestic Behaviour Reviews (Scotland) Act 2025) 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/345/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "The Circular Economy (Scotland) Act 2024 (Commencement No. 3) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/344/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "The Hemp (Third Country Imports) (Amendment) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/193/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "The Planning and Infrastructure Act 2025 (Commencement No. 5 and Transitional Provisions) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1208/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "legislation-new",
-      "title": "The Social Security (Non-Benefit Payments) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1207/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation",
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-19T16:15:50.337Z",
-      "source_id": "statute-equality-2010",
-      "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities"
-        ]
-      }
-    },
-    {
       "run_at": "2026-11-19T16:15:50.337Z",
       "source_id": "statute-equality-2010",
       "title": "The Equality Act 2010 (Public Authorities and Consequential and Supplementary Amendments) Order 2011 effect on Equality Act 2010",
@@ -6770,6 +5143,1754 @@
         "priority": [],
         "ai": [],
         "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Aviation Security (Instructors, Training Providers and Validators) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1255/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "law",
+          "regulation",
+          "security"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Aviation Security (Smaller Aerodromes) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1250/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "security"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Crime and Policing Act 2026 (Youth Diversion Orders: Statutory Guidance) (England and Wales) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1248/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "guidance",
+          "regulation",
+          "statutory"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Land Registration, Statutory Charges, Ground Rents and Registry of Deeds (Electronic Communications) Order (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/206/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "statutory"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Sentencing Act 2026 (Commencement No. 7) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1249/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Taxis (Ballymoney) Order (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/205/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Parking and Waiting Restrictions (Ballymoney) Order (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/204/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 12) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1253/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Private Rented Sector Database Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1246/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "Correction Slip",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1149/pdfs/uksics_20261149_en_001.pdf",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Persistent Organic Pollutants (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1257/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "The Children (Prescribed Orders - Jersey) (England) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1252/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "legislation-new",
+      "title": "Correction slip",
+      "url": "http://www.legislation.gov.uk/ssi/2026/287/pdfs/ssics_20260287_en_001.pdf",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "legislation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-children-2004",
+      "title": "Domestic Abuse Act 2021 effect on Children Act 2004",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2004/31",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "​​Overhauling the local audit system: from strategy to delivery​",
+      "url": "https://www.gov.uk/government/publications/overhauling-the-local-audit-system-from-strategy-to-delivery",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Addressing the local audit backlog in England: Non-compliance lists",
+      "url": "https://www.gov.uk/government/publications/addressing-the-local-audit-backlog-in-england-non-compliance-lists",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "compliance",
+          "statutory"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Local audit: account publication requirements and PSAA surplus funds",
+      "url": "https://www.gov.uk/government/consultations/local-audit-account-publication-requirements-and-psaa-surplus-funds",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "public sector"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Proposal to abolish the local government transparency code",
+      "url": "https://www.gov.uk/government/consultations/proposal-to-abolish-the-local-government-transparency-code",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government",
+          "transparency"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Social tenants get stronger protections from unsafe homes",
+      "url": "https://www.gov.uk/government/news/social-tenants-get-stronger-protections-from-unsafe-homes",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Fire risk assessors profession",
+      "url": "https://www.gov.uk/government/consultations/fire-risk-assessors-profession",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "risk"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Pre-Action Protocol for Housing Conditions Claims: guidance for tenants",
+      "url": "https://www.gov.uk/government/publications/pre-action-protocol-for-housing-conditions-claims-guidance-for-tenants",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Awaab’s Law Phase 2: Guidance for social landlords",
+      "url": "https://www.gov.uk/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance",
+          "law"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Awaab’s Law: Guidance for tenants in social housing",
+      "url": "https://www.gov.uk/government/publications/awaabs-law-guidance-for-tenants-in-social-housing",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance",
+          "law",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Housing disrepair claims",
+      "url": "https://www.gov.uk/government/calls-for-evidence/housing-disrepair-claims",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "govuk-mhclg",
+      "title": "Electrical safety standards in the private and social rented sectors: guidance",
+      "url": "https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance",
+          "local authorities",
+          "regulation",
+          "safety",
+          "standard"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Intellectual Property Act 2014 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Intellectual Property Act 2014 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Rights in Performances (Certain Permitted Uses of Orphan Works) Regulations 2014 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Intellectual Property (Unjustified Threats) Act 2017 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Enterprise and Regulatory Reform Act 2013 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Economy Act 2017 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2016 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2016 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright (Cayman Islands) (Amendment) Order 2016 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright (Cayman Islands) Order 2015 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Rights in Performances (Certain Permitted Uses of Orphan Works) Regulations 2014 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2013 (revoked) effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2012 (revoked) effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2008 (revoked) effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2007 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2006 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright (Gibraltar) Order 2005 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2005 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright (Bermuda) Order 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright (Application to Other Countries) (Amendment) Order 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2026 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) (No. 2) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) (No. 2) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) (No. 2) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2023 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2021 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) (Amendment) Order 2021 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2016 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Performances (Application to Other Countries) Order 2016 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Enterprise and Regulatory Reform Act 2013 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Performances (Moral Rights, etc.) Regulations 2006 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Performances (Moral Rights, etc.) Regulations 2006 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Design Right, Artist’s Resale Right and Copyright (Amendment) Regulations 2023 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Intellectual Property (Unjustified Threats) Act 2017 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Registered Designs (Isle of Man) Order 2013 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "NHS (Charitable Trusts Etc) Act 2016 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Performances (Moral Rights, etc.) Regulations 2006 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Duration of Rights in Performances Regulations 2013 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Duration of Rights in Performances Regulations 2013 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Government of Wales Act 2006 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Duration of Rights in Performances Regulations 2013 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Duration of Rights in Performances Regulations 2013 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Duration of Rights in Performances Regulations 2013 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Copyright and Related Rights) (Amendment) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Intellectual Property (Exhaustion of Rights) (EU Exit) Regulations 2019 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights (Marrakesh Treaty etc.) (Amendment) Regulations 2018 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights (Marrakesh Treaty etc.) (Amendment) Regulations 2018 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights (Marrakesh Treaty etc.) (Amendment) Regulations 2018 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights (Marrakesh Treaty etc.) (Amendment) Regulations 2018 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-11-30T19:55:02.190Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "The Copyright and Related Rights Regulations 2003 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "rights"
+        ]
       }
     }
   ]

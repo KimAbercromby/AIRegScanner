@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T15:58:36.538Z",
+  "run_at": "2026-11-30T19:55:02.190Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -241,10 +241,11 @@
     },
     {
       "id": "iso-42001",
-      "status": "http-error",
-      "http_status": 403,
-      "items_seen": 0,
-      "items_kept": 0
+      "status": "ok",
+      "http_status": 200,
+      "items_seen": 1,
+      "items_kept": 0,
+      "items_discarded": 0
     },
     {
       "id": "statute-pecr-2003",
@@ -457,7 +458,7 @@
     "added": 0,
     "changed": 0,
     "absorbed": 0,
-    "discarded": 0,
+    "discarded": 125,
     "retired": 0,
     "unreviewed": 1
   }
