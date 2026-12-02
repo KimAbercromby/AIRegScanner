@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-11-30T19:55:02.190Z",
+  "last_run": "2026-12-02T03:54:16.542Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -6467,10 +6467,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-foia-2000::effect-a36a546db25cc42e": {
-      "hash": "77c34f51be0ecae9",
+      "hash": "b77919c4d03f98f2",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -8187,10 +8187,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-cabinet-office::/government/organisations/cabinet-office/about/personal-information-charter": {
-      "hash": "28454f89956169bd",
+      "hash": "a1f7d9407a7a0859",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-24T18:35:35.137Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -9333,10 +9333,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-ofsted::/government/publications/big-listen-action-monitoring-reports": {
-      "hash": "ea3e9fb8c09a66a3",
+      "hash": "329d999e938ea628",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -15498,26 +15498,26 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-bb3b5b86a372ac05": {
-      "hash": "e2c073b14d7c261d",
+      "hash": "7e76a967460ddde8",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-1a639f9d789b94be": {
-      "hash": "11cdd6a2dcd1dfac",
+      "hash": "7d2b0a327f8375a2",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-54f6394d63a2a241": {
-      "hash": "46f1a07f7f740a11",
+      "hash": "76b0ffba20e44f8f",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -15530,42 +15530,42 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-e202d731ecf8c262": {
-      "hash": "c85a6adad982d9d9",
+      "hash": "970fa50eab3b6b08",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-ed3ba429cbeab132": {
-      "hash": "c1865669bba602a5",
+      "hash": "a4659d9e20109367",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-a069a00f1f93cd62": {
-      "hash": "f846a5e6cdfb344b",
+      "hash": "0f62c5faa89bf9ef",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-d589a3718cd2b43c": {
-      "hash": "5843dcafb47482ac",
+      "hash": "2b6fecc3b171f7de",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-ac148dbee1f59d22": {
-      "hash": "620bdfc09395ef7e",
+      "hash": "a9b280d5d86e22e8",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -15578,74 +15578,74 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-493693bd1756e622": {
-      "hash": "46f1a07f7f740a11",
+      "hash": "76b0ffba20e44f8f",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-bfdd23c292a947a0": {
-      "hash": "97bf425a3d8e3426",
+      "hash": "133fa616e041481c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-bcf9c8735ad2da74": {
-      "hash": "46f1a07f7f740a11",
+      "hash": "76b0ffba20e44f8f",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-57a78f1ff83e75b9": {
-      "hash": "97bf425a3d8e3426",
+      "hash": "133fa616e041481c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-849f6913873b31ef": {
-      "hash": "97bf425a3d8e3426",
+      "hash": "133fa616e041481c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-7408ed798cce1605": {
-      "hash": "97bf425a3d8e3426",
+      "hash": "133fa616e041481c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-01cf03032cc9a857": {
-      "hash": "97bf425a3d8e3426",
+      "hash": "133fa616e041481c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-3637b8143a210eb8": {
-      "hash": "97bf425a3d8e3426",
+      "hash": "133fa616e041481c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-faae79afe41a2179": {
-      "hash": "97bf425a3d8e3426",
+      "hash": "133fa616e041481c",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -15658,10 +15658,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1972::effect-5063085f186ed33e": {
-      "hash": "c93830ceb473b0a2",
+      "hash": "11963f064fc43e8f",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-09T17:06:28.040Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -40330,10 +40330,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1247": {
-      "hash": "72630e7b8aa40145",
+      "hash": "3d4eec4ecd6ce4bc",
       "body": null,
       "first_seen": "2026-11-26T17:29:46.883Z",
-      "last_changed": "2026-11-26T17:29:46.883Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -40370,10 +40370,10 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/203": {
-      "hash": "4f1ae740200740ae",
+      "hash": "590a6d8dc396f018",
       "body": null,
       "first_seen": "2026-11-26T17:29:46.883Z",
-      "last_changed": "2026-11-27T17:11:08.130Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -40634,10 +40634,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/355": {
-      "hash": "45343522e6c804b0",
+      "hash": "4d85340dbf3451e1",
       "body": null,
       "first_seen": "2026-11-27T17:11:08.130Z",
-      "last_changed": "2026-11-27T17:11:08.130Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -40658,10 +40658,10 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/wsi/2026/143": {
-      "hash": "1887a8f89cc97f68",
+      "hash": "43436c2de302c3f6",
       "body": null,
       "first_seen": "2026-11-27T17:11:08.130Z",
-      "last_changed": "2026-11-27T17:11:08.130Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -40706,18 +40706,18 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1255": {
-      "hash": "77c462b6b245fedb",
+      "hash": "927d86c4537805c0",
       "body": null,
       "first_seen": "2026-11-30T19:55:02.190Z",
-      "last_changed": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1250": {
-      "hash": "37a0675923082f4f",
+      "hash": "02aac504876fe157",
       "body": null,
       "first_seen": "2026-11-30T19:55:02.190Z",
-      "last_changed": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -40762,10 +40762,10 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1253": {
-      "hash": "ddbdde40e2eeff08",
+      "hash": "8f901633568a5348",
       "body": null,
       "first_seen": "2026-11-30T19:55:02.190Z",
-      "last_changed": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -40778,10 +40778,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/uksi/2026/1149/pdfs/uksics_20261149_en_001.pdf": {
-      "hash": "42539b3842dc16f2",
+      "hash": "e7fbaf30093bbe2c",
       "body": null,
       "first_seen": "2026-11-30T19:55:02.190Z",
-      "last_changed": "2026-11-30T19:55:02.190Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -41526,6 +41526,214 @@
       "body": null,
       "first_seen": "2026-11-30T19:55:02.190Z",
       "last_changed": "2026-11-30T19:55:02.190Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1258": {
+      "hash": "24db3a655a506d9d",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1264": {
+      "hash": "4c085b9642a77452",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1262": {
+      "hash": "d850211830c5b5d8",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1259": {
+      "hash": "66ef40aa3505e787",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1251": {
+      "hash": "cffb2784eb5ac0e6",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1265": {
+      "hash": "8847b3474b529e8e",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1261": {
+      "hash": "8a54fd8dd3f9e690",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nia/2026/11": {
+      "hash": "53594a8cada04185",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1254": {
+      "hash": "8842770c8749bed5",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/208": {
+      "hash": "262e8db277358af2",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1256": {
+      "hash": "03ea5182c05dad51",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/wsi/2026/111/pdfs/wsics_20260111_mi_001.pdf": {
+      "hash": "ebd669f0ac33613e",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/wsi/2026/63/pdfs/wsics_20260063_mi_001.pdf": {
+      "hash": "696f49efb6c408d6",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "statute-foia-2000::effect-61afbdd25428228b": {
+      "hash": "6876e1c8a62a835e",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-foia-2000::effect-5d3cac374abbf53d": {
+      "hash": "e15789f4dcf34eec",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/government/publications/list-of-cabinet-committees": {
+      "hash": "a4d225bde0917e62",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/government/publications/privacy-notice-test-learn-grow-regional-capability-fund-recipients": {
+      "hash": "d7d7ca2c1ee29252",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/government/publications/privacy-notice-test-learn-grow-regional-capability-fund-comparators": {
+      "hash": "89451ad5ca15c976",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/parks-funding-return-on-investment-rapid-review": {
+      "hash": "ca1b19f590f38441",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/place-based-budgets-programme": {
+      "hash": "84fa678a5dfea500",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-lga-1972::effect-bc65a54ccfac2325": {
+      "hash": "cfec4d500fb5b566",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-lga-1972::effect-3e4b7c1ed96f8310": {
+      "hash": "e6afabd0c64038a0",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-lga-1972::effect-bd3606ae88c4f2c2": {
+      "hash": "e6afabd0c64038a0",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-lga-1972::effect-22f1beabda80d354": {
+      "hash": "e6afabd0c64038a0",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-lga-1972::effect-7d0af46c940ba7a0": {
+      "hash": "3c568dd659b91f13",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-lga-1972::effect-0d808fd5b761196e": {
+      "hash": "3c568dd659b91f13",
+      "body": null,
+      "first_seen": "2026-12-02T03:54:16.542Z",
+      "last_changed": "2026-12-02T03:54:16.542Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     }

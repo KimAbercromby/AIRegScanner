@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30T19:55:02.190Z",
+  "run_at": "2026-12-02T03:54:16.542Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -89,7 +89,7 @@
       "http_status": 200,
       "items_seen": 100,
       "items_kept": 0,
-      "items_discarded": 22
+      "items_discarded": 23
     },
     {
       "id": "statute-procurement-2023",
@@ -458,7 +458,7 @@
     "added": 0,
     "changed": 0,
     "absorbed": 0,
-    "discarded": 125,
+    "discarded": 55,
     "retired": 0,
     "unreviewed": 1
   }
