@@ -76496,14 +76496,14 @@
       "affects_sections": [],
       "affects_artefacts": [],
       "review_flags": [],
-      "status": "unreviewed",
+      "status": "reviewed",
       "issue_number": 866,
-      "decision": null,
-      "decision_valid": null,
-      "reviewed_by": null,
-      "reviewed_by_role": null,
-      "reviewed_at": null,
-      "outcome": null,
+      "decision": "no-change",
+      "decision_valid": true,
+      "reviewed_by": "KimAbercromby",
+      "reviewed_by_role": "Framework author and reviewer (role to be confirmed)",
+      "reviewed_at": "2026-12-02T08:56:05Z",
+      "outcome": "GDS community page for the cross-government data and AI ethics forum. Describes a community and sets no requirements; no playbook section or artefact is affected. Change appears to be a minor edit to a page first published June 2024.",
       "commencement_alerts": [],
       "generated": null,
       "relevance": {
@@ -76518,7 +76518,8 @@
             "public sector"
           ]
         }
-      }
+      },
+      "decision_authorised": true
     }
   ],
   "next_record_id": 1557
