@@ -76520,7 +76520,107 @@
         }
       },
       "decision_authorised": true
+    },
+    {
+      "record_id": "REG-1557",
+      "event": "new",
+      "source_id": "legislation-new",
+      "publisher": "The National Archives (legislation.gov.uk)",
+      "tier": 1,
+      "title": "The Data (Use and Access) Act 2025 (Commencement No. 11) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1272/made",
+      "date_published": "2026-12-04T14:25:26.410406Z",
+      "date_in_force": null,
+      "date_retrieved": "2026-12-04T15:37:59.466Z",
+      "content_hash": "d88bbb809db485ff",
+      "body_hash": null,
+      "previous_body_hash": null,
+      "topics": [
+        "adm-article-22"
+      ],
+      "current_awareness": false,
+      "reference_only": false,
+      "affects_sections": [
+        "2.5",
+        "4.6.1",
+        "4.7.7"
+      ],
+      "affects_artefacts": [
+        "AIG-ASS-05 Data Protection Impact Assessment",
+        "AIG-DEC-03 Governance Decision Record",
+        "AIG-OPS-04 AI Contestability and Redress Control"
+      ],
+      "review_flags": [],
+      "status": "unreviewed",
+      "issue_number": 870,
+      "decision": null,
+      "decision_valid": null,
+      "reviewed_by": null,
+      "reviewed_by_role": null,
+      "reviewed_at": null,
+      "outcome": null,
+      "commencement_alerts": [],
+      "generated": null,
+      "relevance": {
+        "level": "focused",
+        "reason": "priority-framework",
+        "signals": {
+          "priority": [
+            "data (use and access) act"
+          ],
+          "ai": [],
+          "governance": [
+            "act 20",
+            "regulation"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "REG-1558",
+      "event": "changed",
+      "source_id": "govuk-gds",
+      "publisher": "Government Digital Service (via GOV.UK Search API)",
+      "tier": 2,
+      "title": "Find out how algorithmic tools are used in public organisations",
+      "url": "https://www.gov.uk/algorithmic-transparency-records",
+      "date_published": "2026-12-03T09:16:43Z",
+      "date_in_force": null,
+      "date_retrieved": "2026-12-04T15:37:59.466Z",
+      "content_hash": "72bd7ffcd7a86427",
+      "body_hash": null,
+      "previous_body_hash": null,
+      "topics": [],
+      "current_awareness": false,
+      "reference_only": false,
+      "affects_sections": [],
+      "affects_artefacts": [],
+      "review_flags": [],
+      "status": "unreviewed",
+      "issue_number": 871,
+      "decision": null,
+      "decision_valid": null,
+      "reviewed_by": null,
+      "reviewed_by_role": null,
+      "reviewed_at": null,
+      "outcome": null,
+      "commencement_alerts": [],
+      "generated": null,
+      "relevance": {
+        "level": "focused",
+        "reason": "ai-and-governance",
+        "signals": {
+          "priority": [],
+          "ai": [
+            "algorithm",
+            "algorithmic"
+          ],
+          "governance": [
+            "public sector"
+          ]
+        }
+      }
     }
   ],
-  "next_record_id": 1557
+  "next_record_id": 1559
 }

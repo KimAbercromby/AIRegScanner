@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-03T08:37:58.842Z",
+  "last_run": "2026-12-04T15:37:59.466Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -420,10 +420,10 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "statute-equality-2010::effect-3b448bd5d8ac512c": {
-      "hash": "2fd573ff3bf9d8b8",
+      "hash": "a90da4d2cb3aa753",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -4355,50 +4355,50 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-94a825956bb4c815": {
-      "hash": "094c64399c5bf420",
+      "hash": "c92a053705e4e00b",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-cc5f40e509d01c36": {
-      "hash": "06afff02d80caa95",
+      "hash": "8adb3b6d41f120be",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-ee55db1a1e1b9ffc": {
-      "hash": "658cf7418ac837a9",
+      "hash": "bbe7531a1b334ede",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-87319c160c29a670": {
-      "hash": "658cf7418ac837a9",
+      "hash": "bbe7531a1b334ede",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-3d9ab7695f3946dc": {
-      "hash": "658cf7418ac837a9",
+      "hash": "bbe7531a1b334ede",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-19282d20d3a74f84": {
-      "hash": "b46f737c564d023d",
+      "hash": "2662f255b61f5f3e",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-12T15:44:19.767Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -5699,338 +5699,338 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-ed9762772ca879e0": {
-      "hash": "d3913e5dbc992e1f",
+      "hash": "0336932592931311",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-5d6234907907d8b3": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-73368a264c374c36": {
-      "hash": "d3913e5dbc992e1f",
+      "hash": "0336932592931311",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-1f3839e8a55cb067": {
-      "hash": "d3913e5dbc992e1f",
+      "hash": "0336932592931311",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-1d2ac0192e0d2b00": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-21d97cae68b0cd2a": {
-      "hash": "d3913e5dbc992e1f",
+      "hash": "0336932592931311",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-9753b09bee0f2e62": {
-      "hash": "b1cb2ede477941ad",
+      "hash": "baa021c3cac6480a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-4e34b9c7e6d04f57": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-36c789948cca597c": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-5e825cd8ee97a8e5": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-cc31330c01c851b6": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-f0131c49d79d8fcc": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-5f39bf31040b033a": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-62da9685d9bc1434": {
-      "hash": "b1cb2ede477941ad",
+      "hash": "baa021c3cac6480a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-84c1e3b1fb1c0989": {
-      "hash": "93131cc4c0679020",
+      "hash": "2016feb8c70098b2",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-a575bd40332e4060": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-f653b41d0913d9e5": {
-      "hash": "b1cb2ede477941ad",
+      "hash": "baa021c3cac6480a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-66e89ad2efb56693": {
-      "hash": "93131cc4c0679020",
+      "hash": "2016feb8c70098b2",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-50c55e9d052847ee": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-7879ca2ed540415d": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-a3dd99193e6d5a85": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-2898594b3eb296dc": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-761976c8e5cfacd3": {
-      "hash": "f37a18da88ad6bf8",
+      "hash": "bc57af55ba0ee953",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-3165a49d4780f0e5": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-060d09b89c5b732f": {
-      "hash": "93131cc4c0679020",
+      "hash": "2016feb8c70098b2",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-9494db39024a93f0": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-91d161db043fc25b": {
-      "hash": "d3913e5dbc992e1f",
+      "hash": "0336932592931311",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-244f1e858ac17079": {
-      "hash": "d3913e5dbc992e1f",
+      "hash": "0336932592931311",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-581a7ea460e7e4ae": {
-      "hash": "54d763d1bab0fd12",
+      "hash": "cfeb8fd01edd22a0",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-456df3ba3fb733c6": {
-      "hash": "54d763d1bab0fd12",
+      "hash": "cfeb8fd01edd22a0",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-2cce1e5cceb34b72": {
-      "hash": "54d763d1bab0fd12",
+      "hash": "cfeb8fd01edd22a0",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-10688b02fb4d40dd": {
-      "hash": "54d763d1bab0fd12",
+      "hash": "cfeb8fd01edd22a0",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-8a11dd57e900125d": {
-      "hash": "06b0c63c3165138d",
+      "hash": "c9d13b65cd4786da",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-14f995f1a40535b5": {
-      "hash": "005f0b0cb0ff7024",
+      "hash": "f5d076297baf6834",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-6f5997ac277bf8e5": {
-      "hash": "06b0c63c3165138d",
+      "hash": "c9d13b65cd4786da",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-4481fb8feceed900": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-63a45fc624dd1a2b": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-919318518191717e": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-7d5294ce8b723c3d": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-c2834c54660e5c16": {
-      "hash": "005f0b0cb0ff7024",
+      "hash": "f5d076297baf6834",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-ca53393d1f282324": {
-      "hash": "23df8f275db9a309",
+      "hash": "2c59c5786b74334d",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-housing-1996::effect-b2c448efeb114355": {
-      "hash": "053385c46e07d10b",
+      "hash": "7bd490ddf0506d08",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -8339,10 +8339,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-cabinet-office::/algorithmic-transparency-records/desnz-find-ways-to-save-energy-in-your-home": {
-      "hash": "d4b9bf6846087e43",
+      "hash": "cf9aca31d861445f",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -8600,10 +8600,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-gds::/algorithmic-transparency-records": {
-      "hash": "af56f69b367527d7",
+      "hash": "72bd7ffcd7a86427",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-09-24T08:44:12.869Z"
+      "last_changed": "2026-12-04T15:37:59.466Z"
     },
     "govuk-gds::/algorithmic-transparency-records/ico-ice-360-case-creation-automation": {
       "hash": "a8f388aa76712929",
@@ -8693,18 +8693,18 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-gds::/algorithmic-transparency-records/desnz-find-ways-to-save-energy-in-your-home": {
-      "hash": "d4b9bf6846087e43",
+      "hash": "cf9aca31d861445f",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-gds::/algorithmic-transparency-records/desnz-warm-homes-local-grant": {
-      "hash": "0292e8102f28e9f0",
+      "hash": "e5f83bed7f669041",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -23588,18 +23588,18 @@
       "last_changed": "2026-11-12T15:44:19.767Z"
     },
     "statute-ipa-2016::effect-db4aef4a716a67bc": {
-      "hash": "b48f5bd27831947f",
+      "hash": "ac21b4af42a19497",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-12T15:44:19.767Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-ipa-2016::effect-e8964a671a9385dc": {
-      "hash": "441817002b269d88",
+      "hash": "799d616e986c235a",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-12T15:44:19.767Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -24356,90 +24356,90 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-8561174fb4552840": {
-      "hash": "2ceec052833d445d",
+      "hash": "3b1886927a9d3c12",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-586ff2464c354890": {
-      "hash": "8dcaf8c4a3b8bc55",
+      "hash": "0af3af85712e8bc4",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-9b283a03c2b78da4": {
-      "hash": "8dcaf8c4a3b8bc55",
+      "hash": "0af3af85712e8bc4",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-abb29bd72b9a4dae": {
-      "hash": "413cd4a0e5ef3566",
+      "hash": "11039fe6331e72df",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-452146e84e25e3cb": {
-      "hash": "83a4720d798e822b",
+      "hash": "25ff4e98e4ba833e",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-769c38868acaa382": {
-      "hash": "83a4720d798e822b",
+      "hash": "25ff4e98e4ba833e",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-51afce002f4e9a84": {
-      "hash": "83a4720d798e822b",
+      "hash": "25ff4e98e4ba833e",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-15d58093d52b62a5": {
-      "hash": "8dcaf8c4a3b8bc55",
+      "hash": "0af3af85712e8bc4",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-6a36259ceb1d136b": {
-      "hash": "8dcaf8c4a3b8bc55",
+      "hash": "0af3af85712e8bc4",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-830bce6aa7dbd9c7": {
-      "hash": "8dcaf8c4a3b8bc55",
+      "hash": "0af3af85712e8bc4",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-6d99587269e7374f": {
-      "hash": "8dcaf8c4a3b8bc55",
+      "hash": "0af3af85712e8bc4",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-11-07T13:42:54.003Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -41770,10 +41770,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/361": {
-      "hash": "35bcaa08a901613c",
+      "hash": "2bb4cc338f3492c4",
       "body": null,
       "first_seen": "2026-12-03T08:37:58.842Z",
-      "last_changed": "2026-12-03T08:37:58.842Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -42392,6 +42392,204 @@
       "last_changed": "2026-12-03T08:37:58.842Z",
       "discarded": true,
       "discard_reason": "no-ai-keyword"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1269": {
+      "hash": "673a6d533e24b9b3",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1272": {
+      "hash": "d88bbb809db485ff",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/366": {
+      "hash": "3cfe9d3472551ddf",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1270": {
+      "hash": "4b9942680b6279e5",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/365": {
+      "hash": "f41e9fdb67dd87ff",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/364": {
+      "hash": "c884b688d36179fc",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/363": {
+      "hash": "1b8a5eccd96832f4",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/362": {
+      "hash": "42e47ec8cba1033f",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/207": {
+      "hash": "34f18d30623f1a12",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/211": {
+      "hash": "9c6e0c7734b686e9",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1268": {
+      "hash": "c7d5784e2d841cdc",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1267": {
+      "hash": "8c98b83ad9063d02",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/360": {
+      "hash": "92660be50848ead0",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/358": {
+      "hash": "dc47f1bf4dc524d1",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "govuk-cabinet-office::/government/publications/grants-professional-standard": {
+      "hash": "e8e53f2a355923af",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban": {
+      "hash": "b8c0172346e7ce04",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/algorithmic-transparency-records/hmpps-assisted-intelligence-sanitisation": {
+      "hash": "fa86d77171ca4b26",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-gds::/algorithmic-transparency-records/dcms-structured-information-from-text-sift": {
+      "hash": "98b2b94242c97693",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "ai-without-governance-impact"
+    },
+    "govuk-gds::/algorithmic-transparency-records/hmpps-assisted-intelligence-sanitisation": {
+      "hash": "fa86d77171ca4b26",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/92026-movement-to-the-common-platform-for-liability-orders": {
+      "hash": "a8d7d8d2c0c2e7b4",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/council-tax-information-letter-92026-movement-to-common-platform-for-processing-liability-orders-and-lifelong-learning-entitlement": {
+      "hash": "9a25d9f77bf915d5",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/data-centre-campus-longmarsh-green-energy-norfolk-section-35-direction-planning-act-2008": {
+      "hash": "d52446128689f4db",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/statistics/english-private-landlord-survey-2026-main-report": {
+      "hash": "3ddd31de2be67c45",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-dsit-legacy::/algorithmic-transparency-records/desnz-find-ways-to-save-energy-in-your-home": {
+      "hash": "cf9aca31d861445f",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-dsit-legacy::/algorithmic-transparency-records/hmpps-assisted-intelligence-sanitisation": {
+      "hash": "fa86d77171ca4b26",
+      "body": null,
+      "first_seen": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-04T15:37:59.466Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
     }
   }
 }
