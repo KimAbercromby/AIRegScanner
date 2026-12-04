@@ -180,7 +180,7 @@ publisher still exist, does the endpoint still resolve, is the scope still right
 ## Mapping
 
 `mappings.json` contains keywords and candidate review touchpoints in the
-**proposed integrated suite dated 25 September 2026**. Matching is deterministic,
+**proposed integrated suite updated 4 December 2026**. Matching is deterministic,
 case-insensitive, and involves no model. Section headings were checked in the
 packaged grouped-ID playbook and artefacts against the `AIG-GOV`, `AIG-INV`,
 `AIG-ASS`, `AIG-DEC`, `AIG-AGT`, `AIG-OPS` and `AIG-AIMS` catalogue entries.
@@ -208,12 +208,12 @@ competent owner's decision and validation.
 
 `framework-map.json` lists scanner monitoring references for the proposed
 AIG-AIMS-05 suite. `framework-register-snapshot.json` is a reviewed, public-safe
-snapshot of its 58 requirement IDs: names and public source URLs are retained for
-50 public rows, while names and source locations for the eight internal rows are
+snapshot of its 59 requirement IDs: names and public source URLs are retained for
+50 public rows, while names and source locations for the nine internal rows are
 deliberately redacted. It also contains relevant public URLs from AIG-AIMS-13, without
 internal source IDs or assurance metadata.
 
-`npm run framework` and the viewer validate the map against that snapshot: all 58
+`npm run framework` and the viewer validate the map against that snapshot: all 59
 IDs, exact public names, public URLs, redaction, and configured scanner source IDs.
 They directly compare configured source URLs with the public reference URLs and
 report unmatched requirements as gaps; broad publisher searches are not proof of
@@ -262,8 +262,8 @@ assert a public URL or publication location for either file. Its existence, a
 package reference, or closing a scanner issue cannot grant permission. The
 mapping's topic-specific prompts and the same human-review boundary appear in
 flagged GitHub issue bodies, without a local-only workbook hyperlink.
-This addition changes no AIG catalogue entries or IDs: the active AIG catalogue
-count remains 52.
+This addition changes no AIG catalogue entries or IDs. The 4 December 2026 suite
+update adds AIG-GOV-07, so the active AIG catalogue count is 53.
 
 A publication, mapping match, or AGPI prioritisation result cannot waive case-specific
 screening or duties under Equality Act 2010 s.149, Human Rights Act 1998 s.6, privacy,
@@ -518,8 +518,8 @@ npm test
 npm run framework
 ```
 
-The framework tests ensure all 58 REQ IDs appear once, all public names match the
-reviewed snapshot, the eight internal rows remain redacted and unmonitored, and each
+The framework tests ensure all 59 REQ IDs appear once, all public names match the
+reviewed snapshot, the nine internal rows remain redacted and unmonitored, and each
 source ID resolves. Source alignment gaps remain visible by design. The strict
 framework check fails while source gaps or partial matches remain. These checks
 validate scanner metadata only; they do not establish coverage success or legal

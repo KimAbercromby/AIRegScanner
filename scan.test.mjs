@@ -27,15 +27,15 @@ test('topic mappings target the pinned grouped draft without approving it', () =
   assert.equal(mappings.mapping_alignment.status, 'reviewed-proposed-not-approved');
   assert.match(mappings.mapping_alignment.note, /not required changes, legal applicability findings, or approval/i);
   assert.equal(mappings.mapping_alignment.catalogue_pin_status, 'pinned-reviewed-proposed');
-  const archiveName = 'AI_Governance_Suite_Corrected_2026-09-28_v3.zip';
+  const archiveName = 'AI_Governance_Toolkit_full_suite_updated.zip';
   assert.equal(mappings.mapping_alignment.current_target, `downloads/${archiveName}`);
   const archive = join(HERE, '..', 'downloads', archiveName);
   if (existsSync(archive)) {
     const digest = createHash('sha256').update(readFileSync(archive)).digest('hex');
     assert.equal(digest, mappings.mapping_alignment.archive_sha256, 'updated suite needs revalidation');
     const filenames = execFileSync('unzip', ['-Z', '-1', archive], { encoding: 'utf8' }).trim().split('\n');
-    const ids = new Set(filenames.map((name) => name.match(/^(AIG-(?:GOV|INV|ASS|DEC|AGT|OPS|AIMS)-\d{2})(?:[_\s-]|$)/)?.[1]).filter(Boolean));
-    assert.equal(ids.size, 52, 'the grouped catalogue contains 52 controlled artefact IDs');
+    const ids = new Set(filenames.map((name) => name.split('/').pop().match(/^(AIG-(?:GOV|INV|ASS|DEC|AGT|OPS|AIMS)-\d{2})(?:[_\s-]|$)/)?.[1]).filter(Boolean));
+    assert.equal(ids.size, 53, 'the grouped catalogue contains 53 controlled artefact IDs');
     assert.ok([...ids].includes('AIG-INV-05'), 'the proposed map has a catalogue ID');
     for (const topic of mappings.topics) {
       for (const pointer of topic.affects_artefacts) {

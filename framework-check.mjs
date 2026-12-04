@@ -74,10 +74,10 @@ function sourceDirectlyMatches(source, referenceUrl) {
 // Compare the public scanner map with a small reviewed snapshot, never with a
 // live workbook. Internal Council entries have IDs only; their contents are
 // intentionally absent from the snapshot.
-// Counts follow proposed AIG-AIMS-05 v1.9 (suite v3.9.10): REQ-001 to REQ-058, of which REQ-044 to REQ-051
-// are internal Council rows withheld from the public map.
-export const REGISTER_REQUIREMENTS = 58;
-export const REDACTED_REQUIREMENTS = 8;
+// Counts follow proposed AIG-AIMS-05 (toolkit full suite, updated 2026-12-04): REQ-001 to REQ-059, of which
+// REQ-044 to REQ-051 and REQ-059 are internal Council rows withheld from the public map.
+export const REGISTER_REQUIREMENTS = 59;
+export const REDACTED_REQUIREMENTS = 9;
 export const PUBLIC_REQUIREMENTS = REGISTER_REQUIREMENTS - REDACTED_REQUIREMENTS;
 
 export function auditPublicRegister(map, snapshot, sourcesFile) {
