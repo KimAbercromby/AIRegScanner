@@ -1,6 +1,6 @@
 {
   "snapshot_version": "1",
-  "purpose": "Public-safe verification snapshot from the proposed AIG-AIMS-05 Applicable Requirements sheet. Stable Requirement IDs were checked across all 58 rows; these REQ IDs are unchanged by artefact renumbering. Public names and public source URLs are retained for REQ-001–REQ-043 and REQ-052–REQ-058. Names and source locations for internal REQ-044–REQ-051 are deliberately redacted. Not an approved register, applicability decision, or assurance record.",
+  "purpose": "Public-safe verification snapshot from the proposed AIG-AIMS-05 Applicable Requirements sheet. Stable Requirement IDs were checked across all 59 rows; these REQ IDs are unchanged by artefact renumbering. Public names and public source URLs are retained for REQ-001–REQ-043 and REQ-052–REQ-058. Names and source locations for internal REQ-044–REQ-051 and REQ-059 are deliberately redacted. Not an approved register, applicability decision, or assurance record.",
   "requirements": [
     {
       "id": "REQ-001",
@@ -48,7 +48,7 @@
       "id": "REQ-007",
       "name": "Administrative law, statutory powers, procedural fairness and reasoned decision-making",
       "public_source_urls": [
-        "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/explaining-decisions-made-with-artificial-intelligence/part-1-the-basics-of-explaining-ai/legal-framework/"
+        "https://www.gov.uk/government/publications/the-judge-over-your-shoulder"
       ]
     },
     {
@@ -384,6 +384,10 @@
       "public_source_urls": [
         "https://www.iso.org/standard/81088.html"
       ]
+    },
+    {
+      "id": "REQ-059",
+      "redacted": true
     }
   ],
   "aig_aims_13_public_source_urls": [

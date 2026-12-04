@@ -1,7 +1,7 @@
 {
   "framework_map_version": "0.3",
-  "target_playbook_version": "Proposed grouped-ID suite, 2026-09-28 corrected (v3; unversioned; not approved)",
-  "reviewed_edition_sha256": "a6b0cc53a05b7425dc3010e76877e6da342d740d66512708aee90867e37b977c",
+  "target_playbook_version": "Proposed grouped-ID suite, AI Governance Toolkit full suite updated 2026-12-04 (interim; unversioned; not approved)",
+  "reviewed_edition_sha256": "d63a743942deef3408dc9df22219bbfab4a537f36971ca8d54500cee28fb1424",
   "playbook_anchor": "Draft crosswalk to the playbook's regulatory landscape and monitoring commitments. This is a scanner-source map only; it is not an approved Council register, legal applicability decision, assurance state, or record of a Council decision.",
   "note": "expectation governs scanner monitoring only. must-watch means a source is expected for monitoring; reference means a source may be retained for context. live/dark/gap is computed from sources.json verification_status and says nothing about legal applicability, compliance, approval, or action required. Every system and tier still needs case-specific screening by the responsible owners. 23 Oct 2026: the §2.5 procurement and central-government guidance items were refreshed to the Playbook 19.9.23 wording ahead of a full re-pin of this map and mappings.json to suite v3.9.11.",
   "proposed_relationship_pointer": {
@@ -692,6 +692,14 @@
       "note": "Voluntary international standard series (suite v3.9.10), reference only. No change feed; ISO standard, verify the current parts and editions at revision cycles."
     },
     {
+      "ref": "REQ-059",
+      "item": "Internal Council requirement (details withheld from public map)",
+      "kind": "redacted-internal",
+      "expectation": "not-monitored",
+      "watched_by": [],
+      "note": "Public snapshot intentionally excludes internal Council requirement details and locations."
+    },
+    {
       "ref": "(additional)",
       "item": "Housing Act 1996",
       "kind": "legislation",
@@ -702,6 +710,6 @@
       "note": "Council housing duties engaged where AI supports allocations or homelessness decisions."
     }
   ],
-  "register_anchor": "Public-safe scanner crosswalk validated against a sanitized snapshot of the 58 stable REQ IDs in proposed AIG-AIMS-05, names and public source URLs (public rows only), with relevant public URLs in AIG-AIMS-13. REQ identifiers are unchanged by artefact renumbering. Internal Council requirement names, links, owners and statuses are deliberately withheld. This map is for publisher monitoring, not an authoritative register, applicability decision, approval, or ISO conformity assessment.",
+  "register_anchor": "Public-safe scanner crosswalk validated against a sanitized snapshot of the 59 stable REQ IDs in proposed AIG-AIMS-05, names and public source URLs (public rows only), with relevant public URLs in AIG-AIMS-13. REQ identifiers are unchanged by artefact renumbering. Internal Council requirement names, links, owners and statuses are deliberately withheld. This map is for publisher monitoring, not an authoritative register, applicability decision, approval, or ISO conformity assessment.",
   "target_register": "Proposed AIG-AIMS-05 references; source map checked against sanitized AIG-AIMS-05/AIG-AIMS-13 public-source snapshot"
 }
