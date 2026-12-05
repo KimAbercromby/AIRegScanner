@@ -3,44 +3,6 @@
   "entries": [
     {
       "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "UK-EU Summit package - factsheet and mythbuster",
-      "url": "https://www.gov.uk/government/news/uk-eu-summit-package-factsheet-and-mythbuster",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "govuk-mhclg",
-      "title": "Planning Skills and Capacity Survey 2026",
-      "url": "https://www.gov.uk/government/publications/planning-skills-and-capacity-survey-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "govuk-mhclg",
-      "title": "Statutory intervention: Birmingham City Council",
-      "url": "https://www.gov.uk/government/collections/statutory-intervention-birmingham-city-council",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "statutory"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
       "source_id": "govuk-mhclg",
       "title": "Statutory intervention: Nottingham City Council",
       "url": "https://www.gov.uk/government/collections/statutory-intervention-nottingham-city-council-minded-to-decision",
@@ -6750,6 +6712,48 @@
         "ai": [],
         "governance": [
           "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-05T16:03:54.163Z",
+      "source_id": "legislation-new",
+      "title": "The Manston Airport Development Consent (Amendment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1273/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-05T16:03:54.163Z",
+      "source_id": "legislation-new",
+      "title": "The Separation of Waste (England) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1269/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-05T16:03:54.163Z",
+      "source_id": "legislation-new",
+      "title": "The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1268/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
         ]
       }
     }
