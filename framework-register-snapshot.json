@@ -1,6 +1,6 @@
 {
   "snapshot_version": "1",
-  "purpose": "Public-safe verification snapshot from the proposed AIG-AIMS-05 Applicable Requirements sheet. Stable Requirement IDs were checked across all 59 rows; these REQ IDs are unchanged by artefact renumbering. Public names and public source URLs are retained for REQ-001–REQ-043 and REQ-052–REQ-058. Names and source locations for internal REQ-044–REQ-051 and REQ-059 are deliberately redacted. Not an approved register, applicability decision, or assurance record.",
+  "purpose": "Public-safe verification snapshot from the proposed AIG-AIMS-05 Applicable Requirements sheet. Stable Requirement IDs were checked across all 61 rows; these REQ IDs are unchanged by artefact renumbering. Public names and public source URLs are retained for REQ-001–REQ-043, REQ-052–REQ-058 and REQ-060–REQ-061. Names and source locations for internal REQ-044–REQ-051 and REQ-059 are deliberately redacted. Not an approved register, applicability decision, or assurance record.",
   "requirements": [
     {
       "id": "REQ-001",
@@ -388,6 +388,20 @@
     {
       "id": "REQ-059",
       "redacted": true
+    },
+    {
+      "id": "REQ-060",
+      "name": "NIST AI Risk Management Framework 1.0 (NIST AI 100-1, January 2023)",
+      "public_source_urls": [
+        "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10"
+      ]
+    },
+    {
+      "id": "REQ-061",
+      "name": "OWASP Agent Control Standard (OWASP GenAI Security Project, 1 September 2026)",
+      "public_source_urls": [
+        "https://genai.owasp.org/resource/agent-control-standard-acs/"
+      ]
     }
   ],
   "aig_aims_13_public_source_urls": [
