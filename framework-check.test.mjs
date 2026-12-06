@@ -143,7 +143,9 @@ test('public-source audit validates exact names and reports unmatched URLs as ga
   assert.equal(audit.summary.public_requirements, 52);
   assert.equal(audit.summary.exact_name_matches, 52);
   assert.equal(audit.summary.redacted_internal_not_monitored, 9);
-  assert.equal(audit.summary.partial, 1, 'only the explicitly documented UK GDPR proxy is partial');
+  assert.equal(audit.summary.partial, 2, 'the UK GDPR proxy and REQ-003 (DUAA feed matches 1 of its 3 register URLs) are partial');
+  assert.equal(audit.rows.find((row) => row.ref === 'REQ-003').status, 'partial');
+  assert.equal(audit.rows.find((row) => row.ref === 'REQ-003').expectedUrls.length, 3, 'REQ-003 carries all three AIG-AIMS-05 public URLs');
   assert.equal(audit.rows.find((row) => row.ref === 'REQ-001').status, 'partial');
   assert.equal(audit.rows.find((row) => row.ref === 'REQ-001').matchedUrls.length, 0, 'proxy is not reported as a direct URL match');
   assert.ok(audit.summary.matched < audit.summary.public_requirements, 'do not imply every public requirement has a matching monitor feed');
