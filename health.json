@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-06T16:06:33.937Z",
+  "run_at": "2026-12-07T20:28:04.103Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -458,7 +458,7 @@
     "added": 0,
     "changed": 0,
     "absorbed": 0,
-    "discarded": 0,
+    "discarded": 14,
     "retired": 0,
     "unreviewed": 2
   }

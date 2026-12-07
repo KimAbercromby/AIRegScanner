@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-06T16:06:33.937Z",
+  "last_run": "2026-12-07T20:28:04.103Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -41746,18 +41746,18 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/210": {
-      "hash": "ecf1ca2ca7bc19dc",
+      "hash": "010542c2a81bec3c",
       "body": null,
       "first_seen": "2026-12-03T08:37:58.842Z",
-      "last_changed": "2026-12-03T08:37:58.842Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/209": {
-      "hash": "b01f713183dcb5d8",
+      "hash": "966f9e61c491d369",
       "body": null,
       "first_seen": "2026-12-03T08:37:58.842Z",
-      "last_changed": "2026-12-03T08:37:58.842Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -41986,10 +41986,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "lga-guidance::https://www.local.gov.uk/publications/public-mental-health-must-know-councillors": {
-      "hash": "fb4edcd0b4791b9f",
+      "hash": "0b4d2b48c2fdccca",
       "body": null,
       "first_seen": "2026-12-03T08:37:58.842Z",
-      "last_changed": "2026-12-03T08:37:58.842Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
       "discarded": true,
       "discard_reason": "no-ai-keyword"
     },
@@ -42464,10 +42464,10 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/211": {
-      "hash": "9c6e0c7734b686e9",
+      "hash": "000f4b7b2957f217",
       "body": null,
       "first_seen": "2026-12-04T15:37:59.466Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -42598,6 +42598,86 @@
       "last_changed": "2026-12-05T16:03:54.163Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1280": {
+      "hash": "847d30b520fd8e9a",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1282": {
+      "hash": "09499a851ed184eb",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/367": {
+      "hash": "0c02157f5d72d162",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1274": {
+      "hash": "5805efcc4d661c0f",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/214": {
+      "hash": "fc429d889467e727",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/213": {
+      "hash": "94163afb7fafae41",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/212": {
+      "hash": "b63a00593d692cc1",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/wsi/2026/52/pdfs/wsics_20260052_en_001.pdf": {
+      "hash": "25eb069d302dabf4",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "govuk-mhclg::/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence": {
+      "hash": "c4d8173bb47f79f4",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "lga-guidance::https://www.local.gov.uk/publications/tackling-serious-violence-and-domestic-abuse-must-know-councillors": {
+      "hash": "5a5c0e7c565705f1",
+      "body": null,
+      "first_seen": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-07T20:28:04.103Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
     }
   }
 }
