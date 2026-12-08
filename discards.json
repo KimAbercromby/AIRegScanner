@@ -3,210 +3,6 @@
   "entries": [
     {
       "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-housing",
-      "title": "Leicester City Council (25 020 925)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-020-925",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Ealing (25 023 548)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-023-548",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Waltham Forest (25 024 698)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-024-698",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Newham (25 025 693)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-025-693",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-housing",
-      "title": "Nottingham City Council (25 026 072)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-026-072",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Croydon (25 026 174)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-026-174",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-housing",
-      "title": "Cotswold District Council (25 026 255)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-026-255",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-housing",
-      "title": "Brighton & Hove City Council (25 026 443)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-026-443",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Somerset Council (25 014 167)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-014-167",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "London Borough of Bromley (25 016 614)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-016-614",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Staffordshire County Council (25 017 072)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-017-072",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Stratford-on-Avon District Council (25 018 116)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/disabled-facilities-grants/25-018-116",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Leicester City Council (25 025 606)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-025-606",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Telford & Wrekin Council (25 025 716)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-025-716",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Sheffield City Council (25 028 049)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-028-049",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Newcastle upon Tyne City Council (25 029 336)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/direct-payments/25-029-336",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Wirral Metropolitan Borough Council (25 031 607)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-031-607",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
       "source_id": "lgsco-adult-care",
       "title": "London Borough of Hillingdon (26 008 685)",
       "url": "https://www.lgo.org.uk/decisions/adult-care-services/transport/26-008-685",
@@ -6757,6 +6553,235 @@
       "title": "Tackling serious violence and domestic abuse: A must know for councillors",
       "url": "https://www.local.gov.uk/publications/tackling-serious-violence-and-domestic-abuse-must-know-councillors",
       "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "The REACH (Amendment) (No. 3) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1285/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "The Criminal Legal Aid (Remuneration) (Amendment) (No. 3) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1287/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "legal",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "The Taxation of Property Income (Consequential Amendments) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1289/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "The Customs (Tariff and Miscellaneous Amendments) (No. 8) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1288/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": null,
+      "url": "http://www.legislation.gov.uk/wsi/2026/147/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "The Tobacco and Vapes Act 2026 (Display of Tobacco Products) (Consequential Amendments) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1281/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "The Tobacco and Vapes Act 2026 (Age Verification Defence to Underage Sales) (England and Wales) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1278/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "The Essex (Electoral Changes) (Amendment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1276/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "Correction Slip",
+      "url": "http://www.legislation.gov.uk/uksi/2026/439/pdfs/uksics_20260439_en_001.pdf",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "legislation-new",
+      "title": "Correction Slip",
+      "url": "http://www.legislation.gov.uk/wsi/2026/135/pdfs/wsics_20260135_en_001.pdf",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "govuk-cabinet-office",
+      "title": "UK Biological Security Strategy: Implementation Report, July 2025 - July 2026",
+      "url": "https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "security"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "govuk-mhclg",
+      "title": "Best Value Inspection: West Midlands Fire and Rescue Authority",
+      "url": "https://www.gov.uk/government/collections/best-value-inspection-west-midlands-fire-and-rescue-authority",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "govuk-mhclg",
+      "title": "West Midlands Fire and Rescue Authority: Best Value Inspection Report",
+      "url": "https://www.gov.uk/government/publications/west-midlands-fire-and-rescue-authority-best-value-inspection-report",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "govuk-mhclg",
+      "title": "Community-led Housing Pre-development Fund: grant competition prospectus",
+      "url": "https://www.gov.uk/government/publications/community-led-housing-pre-development-fund-grant-competition-prospectus",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "govuk-mhclg",
+      "title": "Affordable housing supply",
+      "url": "https://www.gov.uk/government/collections/affordable-housing-supply",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "govuk-mhclg",
+      "title": "Rough sleeping data framework, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/rough-sleeping-data-framework-july-to-september-2026",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-08T19:16:10.461Z",
+      "source_id": "govuk-ofsted",
+      "title": "Ofsted strategy 2026 to 2031",
+      "url": "https://www.gov.uk/government/publications/ofsted-strategy-2026-to-2031",
+      "reason": "no-ai-governance-signal",
       "signals": {
         "priority": [],
         "ai": [],
