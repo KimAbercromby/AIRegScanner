@@ -76620,7 +76620,63 @@
           ]
         }
       }
+    },
+    {
+      "record_id": "REG-1559",
+      "event": "content-revised",
+      "source_id": "nist-ai-rmf",
+      "publisher": "NIST (National Institute of Standards and Technology)",
+      "tier": 3,
+      "title": "NIST AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "date_published": null,
+      "date_in_force": null,
+      "date_retrieved": "2026-12-09T21:59:02.976Z",
+      "content_hash": "4418db8cea99d1b6",
+      "body_hash": "b133433347e639b2",
+      "previous_body_hash": "f230d25a2c627216",
+      "topics": [
+        "standards"
+      ],
+      "current_awareness": false,
+      "reference_only": false,
+      "affects_sections": [
+        "3.12",
+        "D.2",
+        "D.4"
+      ],
+      "affects_artefacts": [
+        "AIG-AIMS-05 AIMS Applicable Requirements and Change Register",
+        "AIG-AIMS-06 AIMS Clause Conformity Register",
+        "AIG-AIMS-12 AIMS Clause Level Crosswalk"
+      ],
+      "review_flags": [],
+      "status": "unreviewed",
+      "issue_number": 886,
+      "decision": null,
+      "decision_valid": null,
+      "reviewed_by": null,
+      "reviewed_by_role": null,
+      "reviewed_at": null,
+      "outcome": null,
+      "commencement_alerts": [],
+      "generated": null,
+      "relevance": {
+        "level": "focused",
+        "reason": "priority-framework",
+        "signals": {
+          "priority": [
+            "nist ai risk management framework"
+          ],
+          "ai": [],
+          "governance": [
+            "assurance",
+            "governance",
+            "risk"
+          ]
+        }
+      }
     }
   ],
-  "next_record_id": 1559
+  "next_record_id": 1560
 }

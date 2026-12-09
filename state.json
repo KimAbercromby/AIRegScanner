@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-08T19:16:10.461Z",
+  "last_run": "2026-12-09T21:59:02.976Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -10809,9 +10809,9 @@
     },
     "nist-ai-rmf::https://www.nist.gov/itl/ai-risk-management-framework": {
       "hash": "4418db8cea99d1b6",
-      "body": "f230d25a2c627216",
+      "body": "b133433347e639b2",
       "first_seen": "2026-07-28T20:50:00.275Z",
-      "last_changed": "2026-10-02T07:15:56.239Z"
+      "last_changed": "2026-12-09T21:59:02.976Z"
     },
     "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/266": {
       "hash": "516ec3d3764ad571",
@@ -42456,10 +42456,10 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/207": {
-      "hash": "34f18d30623f1a12",
+      "hash": "ba860c9446b226be",
       "body": null,
       "first_seen": "2026-12-04T15:37:59.466Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -42632,10 +42632,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/214": {
-      "hash": "fc429d889467e727",
+      "hash": "d31eee6e96ce653c",
       "body": null,
       "first_seen": "2026-12-07T20:28:04.103Z",
-      "last_changed": "2026-12-07T20:28:04.103Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -42798,6 +42798,566 @@
       "last_changed": "2026-12-08T19:16:10.461Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1300": {
+      "hash": "c4fd80c81bc46898",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1292": {
+      "hash": "3f66cdf1efa8cc49",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1290": {
+      "hash": "be7666f29418b053",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1296": {
+      "hash": "94aadda6038fb107",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/369": {
+      "hash": "8a24cd153747cd29",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1291": {
+      "hash": "ed8554507f0a069a",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1279": {
+      "hash": "4ba9c36d454ed1b4",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1275": {
+      "hash": "c7e856a27912ef22",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1284": {
+      "hash": "ef9394eac3e81abe",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1283": {
+      "hash": "a2b4b4d091e6a7a0",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1277": {
+      "hash": "078ee3678074bac3",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/uksi/2026/1214/pdfs/uksics_20261214_en_001.pdf": {
+      "hash": "cafff2f545b5ea9c",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/uksi/2026/986/pdfs/uksics_20260986_en_001.pdf": {
+      "hash": "eabfd7e4733d0d09",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/uksi/2019/1397/pdfs/uksics_20191397_en_001.pdf": {
+      "hash": "3dc9ff9f3f025c3c",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/government/speeches/security-minister-launches-national-cyber-action-plan": {
+      "hash": "91afc3584304c6c3",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/government/publications/national-cyber-action-plan": {
+      "hash": "2c26c664103850e9",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan": {
+      "hash": "b88ee22b7790b0c9",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/bedford-borough-council-letter-to-chief-executive-9-december-2026": {
+      "hash": "8ea0eabb4dd12ba8",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/basildon-borough-council-letter-to-the-chief-executive-9-december-2026": {
+      "hash": "d5649f151ddfef3a",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "lga-guidance::https://www.local.gov.uk/publications/python-and-r-local-authorities-guidance-support-implementation": {
+      "hash": "40cf7b485c154a6e",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/private-housing/25-020-433": {
+      "hash": "f1e6a868d1a7b013",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/homelessness/25-021-217": {
+      "hash": "c62403ecbfb359e3",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/allocations/25-021-851": {
+      "hash": "1186134e93de4abe",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/other/25-023-108": {
+      "hash": "a8b5b384fa2da530",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/private-housing/25-024-638": {
+      "hash": "bcc8aae8eae6ae8f",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/allocations/25-026-232": {
+      "hash": "08131af3b15d10da",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/allocations/25-026-336": {
+      "hash": "f87464cc535f78d3",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/allocations/25-027-020": {
+      "hash": "3bb71f23ad528759",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/allocations/25-027-436": {
+      "hash": "bccc67c12925a015",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-housing::https://www.lgo.org.uk/decisions/housing/homelessness/25-027-470": {
+      "hash": "21b6228713857063",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-011-993": {
+      "hash": "7ec1d54b5aa3193b",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/charging/25-012-754": {
+      "hash": "70a19f16959a96db",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/disabled-facilities-grants/25-027-295": {
+      "hash": "9e3c951526c0a5c7",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/residential-care/25-028-274": {
+      "hash": "5304798b98bc3f05",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/transport/26-011-914": {
+      "hash": "0ff137991a77a314",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/transport/26-015-635": {
+      "hash": "87c0a8d32d961d6f",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/other/26-020-489": {
+      "hash": "e9fa2d89c7ebeea0",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/charging/25-018-610": {
+      "hash": "251668eb9f0916fd",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-020-726": {
+      "hash": "80535de4787eb28e",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-adult-care::https://www.lgo.org.uk/decisions/adult-care-services/charging/25-022-404": {
+      "hash": "bf1f85a4f554cb86",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-019-239": {
+      "hash": "e52e58b4e62da548",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-019-936": {
+      "hash": "8b90936d08897f03",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/other/25-026-907": {
+      "hash": "bc2f993c11fea3f1",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/other/25-028-095": {
+      "hash": "ed195fb38f5c6532",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/fostering/26-004-285": {
+      "hash": "ed1eb4234e3835c9",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/other/26-019-128": {
+      "hash": "ff101eae6ad651ad",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/looked-after-children/26-020-572": {
+      "hash": "414a55149882a14c",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/disabled-children/25-017-597": {
+      "hash": "ade77055974118de",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-018-864": {
+      "hash": "d20f143da1999455",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-childrens-care::https://www.lgo.org.uk/decisions/children-s-care-services/adoption/25-021-114": {
+      "hash": "a3a27dc0abc81487",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/special-educational-needs/25-020-523": {
+      "hash": "08be1127ff6b8acd",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/special-educational-needs/25-026-375": {
+      "hash": "d9934f3f7a69db0e",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/special-educational-needs/25-014-117": {
+      "hash": "bfeb7e25c3b2e5c2",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/special-educational-needs/25-026-676": {
+      "hash": "c9b9f73e4ef9e488",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/special-educational-needs/25-028-927": {
+      "hash": "3ed65ea6ee08b5df",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/special-educational-needs/25-029-128": {
+      "hash": "2b3a78521951b366",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/special-educational-needs/25-029-462": {
+      "hash": "74a6552b54ba8037",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/school-transport/26-019-876": {
+      "hash": "3ca2085eb9290852",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/alternative-provision/25-019-557": {
+      "hash": "8fd23cd5ce4ee63a",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-education::https://www.lgo.org.uk/decisions/education/special-educational-needs/25-020-866": {
+      "hash": "0b6884991b602a51",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/local-welfare-payments/25-026-338": {
+      "hash": "ba33552dea3088e9",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-476": {
+      "hash": "88eb48a281a7ba3b",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-000-461": {
+      "hash": "5a60ce35857a6fd9",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-010-995": {
+      "hash": "9bf9328f19db9220",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-021-170": {
+      "hash": "46382e63da876553",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/other/25-023-201": {
+      "hash": "b1530adc263ae6b9",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/housing-benefit-and-council-tax-benefit/26-000-215": {
+      "hash": "fc2523bf0218709b",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-000-505": {
+      "hash": "62102642cd7baa85",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/other/26-020-202": {
+      "hash": "42ef59d43efef97a",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "lgsco-benefits::https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-020-775": {
+      "hash": "3504faabf1d3215b",
+      "body": null,
+      "first_seen": "2026-12-09T21:59:02.976Z",
+      "last_changed": "2026-12-09T21:59:02.976Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
     }
   }
 }

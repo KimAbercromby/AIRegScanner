@@ -2,959 +2,6 @@
   "note": "Items considered and rejected by the relevance gate. Retained so the gate can be audited.",
   "entries": [
     {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-adult-care",
-      "title": "London Borough of Hillingdon (26 008 685)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/transport/26-008-685",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Nottingham City Council (25 005 900)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/adoption/25-005-900",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Westminster City Council (25 007 425)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-007-425",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Cambridgeshire County Council (25 024 694)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-024-694",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Central Bedfordshire Council (25 025 801)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/adoption/25-025-801",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Kent County Council (25 027 489)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/disabled-children/25-027-489",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "East Sussex County Council (25 027 870)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/25-027-870",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Cambridgeshire County Council (26 002 299)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/26-002-299",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Devon County Council (26 013 215)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-013-215",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "London Borough of Bexley (26 013 507)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-013-507",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Lincolnshire County Council (26 016 899)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-016-899",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "West Northamptonshire Council (25 015 220)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-015-220",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "Devon County Council (25 015 709)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-015-709",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "Devon County Council (25 016 376)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-016-376",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "Suffolk County Council (25 016 582)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-016-582",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "East Sussex County Council (25 017 249)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-017-249",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "Oxfordshire County Council (25 017 594)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-017-594",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "Bournemouth, Christchurch and Poole Council (25 018 246)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-018-246",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "West Sussex County Council (25 025 984)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-025-984",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-education",
-      "title": "Suffolk County Council (25 026 586)",
-      "url": "https://www.lgo.org.uk/decisions/education/school-transport/25-026-586",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Tower Hamlets (25 027 265)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-027-265",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Hammersmith & Fulham (25 029 594)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/local-welfare-payments/25-029-594",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "Mole Valley District Council (25 031 165)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-165",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Haringey (25 031 852)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-852",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "Burnley Borough Council (26 003 364)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-003-364",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "Westminster City Council (26 019 825)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/housing-benefit-and-council-tax-benefit/26-019-825",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "Peterborough City Council (25 017 968)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-017-968",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "Manchester City Council (25 030 500)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-030-500",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Croydon (25 031 132)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-132",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-25T17:46:25.957Z",
-      "source_id": "lgsco-benefits",
-      "title": "Central Bedfordshire Council (25 031 666)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-666",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Bankruptcy and Attachment (Miscellaneous Amendment) (Scotland) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/356/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Greater London Authority (Consolidated Council Tax Requirement Procedure) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1239/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Civil and Criminal Legal Aid (Remuneration) and Prohibition of Cross-Examination in Person (Fees of Court-Appointed Qualified Legal Representatives) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1240/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "legal",
-          "regulation",
-          "standard"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Proceeds of Crime Act 2002 (References to Financial Investigators) (England and Wales and Northern Ireland) (Amendment) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1244/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "enforcement",
-          "law"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Occupational Pensions (Revaluation) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1243/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Pension Protection Fund (Pension Compensation) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1238/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "legislation",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Sandwell and West Birmingham Hospitals National Health Service Trust (Establishment) and the City Hospital National Health Service Trust and Sandwell Healthcare National Health Service Trust (Dissolution) (Amendment) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1247/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Libya (Sanctions) (EU Exit) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1236/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Crime and Policing Act 2026 (Commencement No. 1) (Scotland) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/354/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": null,
-      "url": "http://www.legislation.gov.uk/wsi/2026/141/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": null,
-      "url": "http://www.legislation.gov.uk/wsi/2026/140/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Administrative and Financial Provisions (2026 Act) (Commencement) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/203/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Climate Change (Carbon Budget 2038-2042) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/202/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Renters’ Rights Act 2025 (Commencement No. 4) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1231/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Pension Schemes Act 2026 (Commencement No. 2 and Transitional Provisions) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1241/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Care Planning, Placement and Case Review (England) (Amendment and Transitional Provision) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1232/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "local authorities",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Air Navigation (Restriction of Flying) (Edinburgh) (No. 3) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1223/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation",
-          "safety",
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Cambourne to Cambridge Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1227/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Air Quality (Amendment) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/200/2026-11-03",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "legislation-new",
-      "title": "The Gas Safety (Management) (Amendment) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/199/2026-11-18",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation",
-          "safety"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-equality-2010",
-      "title": "Local Government and Elections (Wales) Act 2021 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "local government"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-children-1989",
-      "title": "Domestic Abuse Act 2021 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-children-1989",
-      "title": "Domestic Abuse Act 2021 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-children-1989",
-      "title": "Domestic Abuse Act 2021 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-housing-1996",
-      "title": "Domestic Abuse Act 2021 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "National Resilience Standards for Local Resilience Forums (LRFs)",
-      "url": "https://www.gov.uk/government/publications/national-resilience-standards-for-local-resilience-forums-lrfs",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "standard"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Private Parking Code of Practice",
-      "url": "https://www.gov.uk/government/publications/private-parking-code-of-practice",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "code of practice",
-          "standard"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Updating general consents on council land",
-      "url": "https://www.gov.uk/government/consultations/updating-general-consents-on-council-land",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Local government finance policy statement 2027 to 2028",
-      "url": "https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local government"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "High Street Rental Auctions: grants for local authorities",
-      "url": "https://www.gov.uk/government/publications/high-street-rental-auctions-grants-for-local-authorities",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Ukraine Sponsorship Scheme: Visa data by country, upper and lower tier local authority",
-      "url": "https://www.gov.uk/guidance/ukraine-sponsorship-scheme-visa-data-by-country-upper-and-lower-tier-local-authority",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local authority"
-        ]
-      }
-    },
-    {
       "run_at": "2026-11-26T17:29:46.883Z",
       "source_id": "govuk-mhclg",
       "title": "Housing supply: net additional dwellings",
@@ -6782,6 +5829,913 @@
       "title": "Ofsted strategy 2026 to 2031",
       "url": "https://www.gov.uk/government/publications/ofsted-strategy-2026-to-2031",
       "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Access to the Countryside (Coastal Margin) (Weybourne to Hunstanton) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1300/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Lifelong Learning (Student Support) (Amendment of Fees and Awards etc.) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1292/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Local Supported Housing Strategies (Specified Date) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1290/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "oversight",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Northern Ireland Elections (Combined Polls 2027) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1296/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "legislation",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The A90 Trunk Road (Invergowrie, Dundee) (Temporary Prohibition on Use, Waiting, Loading and Unloading) Order 2026",
+      "url": "http://www.legislation.gov.uk/ssi/2026/369/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Data Protection Act 2018 (Competent Authorities) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1291/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "data protection",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Digital Markets, Competition and Consumers Act 2024 (Subscription Contracts) (Consequential Amendments) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1279/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "legislation",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Consumer Subscription Contracts (Cancellation and Information) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1275/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Wireless Telegraphy (Register) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1284/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Wireless Telegraphy (Mobile Spectrum Trading) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1283/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Wireless Telegraphy (Limitation of Number of Licences) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1277/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "Correction slip",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1214/pdfs/uksics_20261214_en_001.pdf",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "Correction slip",
+      "url": "http://www.legislation.gov.uk/uksi/2026/986/pdfs/uksics_20260986_en_001.pdf",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation",
+          "safety"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "Correction slip",
+      "url": "http://www.legislation.gov.uk/uksi/2019/1397/pdfs/uksics_20191397_en_001.pdf",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/214/2026-12-03",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "legislation",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "legislation-new",
+      "title": "The Shellfish Gathering (Conservation) (No.2) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/207/2026-11-26",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "govuk-cabinet-office",
+      "title": "Security Minister launches National Cyber Action Plan",
+      "url": "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "security"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "govuk-cabinet-office",
+      "title": "National Cyber Action Plan",
+      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "govuk-cabinet-office",
+      "title": "Security Minister issues Call to Action at a moment of “national reckoning” on cyber security, as government launches National Cyber Action Plan",
+      "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "security"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "govuk-mhclg",
+      "title": "Bedford Borough Council: Letter to Chief Executive (9 December 2026)",
+      "url": "https://www.gov.uk/government/publications/bedford-borough-council-letter-to-chief-executive-9-december-2026",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "govuk-mhclg",
+      "title": "Basildon Borough Council: Letter to the Chief Executive (9 December 2026)",
+      "url": "https://www.gov.uk/government/publications/basildon-borough-council-letter-to-the-chief-executive-9-december-2026",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "statutory"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lga-guidance",
+      "title": "Python and R in local authorities: Guidance to support implementation",
+      "url": "https://www.local.gov.uk/publications/python-and-r-local-authorities-guidance-support-implementation",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "London Borough of Richmond upon Thames (25 020 433)",
+      "url": "https://www.lgo.org.uk/decisions/housing/private-housing/25-020-433",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "London Borough of Brent (25 021 217)",
+      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-021-217",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "London Borough of Lambeth (25 021 851)",
+      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-021-851",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "London Borough of Lambeth (25 023 108)",
+      "url": "https://www.lgo.org.uk/decisions/housing/other/25-023-108",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "City of Bradford Metropolitan District Council (25 024 638)",
+      "url": "https://www.lgo.org.uk/decisions/housing/private-housing/25-024-638",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "London Borough of Haringey (25 026 232)",
+      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-026-232",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "South Gloucestershire Council (25 026 336)",
+      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-026-336",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "Slough Borough Council (25 027 020)",
+      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-027-020",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "London Borough of Hounslow (25 027 436)",
+      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-027-436",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-housing",
+      "title": "Boston Borough Council (25 027 470)",
+      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-027-470",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Wakefield Metropolitan District Council (25 011 993)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-011-993",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Somerset Council (25 012 754)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-012-754",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Bury Metropolitan Borough Council (25 027 295)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/disabled-facilities-grants/25-027-295",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Birmingham City Council (25 028 274)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/residential-care/25-028-274",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Essex County Council (26 011 914)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/transport/26-011-914",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Peterborough City Council (26 015 635)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/transport/26-015-635",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Cera Care Operations Limited (26 020 489)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/other/26-020-489",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Cheshire West & Chester Council (25 018 610)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-018-610",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Telford & Wrekin Council (25 020 726)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-020-726",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-adult-care",
+      "title": "Kent County Council (25 022 404)",
+      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-022-404",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "London Borough of Bromley (25 019 239)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-019-239",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "Birmingham City Council (25 019 936)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-019-936",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "Devon County Council (25 026 907)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/25-026-907",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "London Borough of Bromley (25 028 095)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/25-028-095",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "London Borough of Enfield (26 004 285)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/fostering/26-004-285",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "Wirral Metropolitan Borough Council (26 019 128)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-019-128",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "London Borough of Hammersmith & Fulham (26 020 572)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/looked-after-children/26-020-572",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "Westminster City Council (25 017 597)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/disabled-children/25-017-597",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "West Northamptonshire Council (25 018 864)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-018-864",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-childrens-care",
+      "title": "Devon County Council (25 021 114)",
+      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/adoption/25-021-114",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Cornwall Council (25 020 523)",
+      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-020-523",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Hampshire County Council (25 026 375)",
+      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-026-375",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Liverpool City Council (25 014 117)",
+      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-014-117",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Wokingham Borough Council (25 026 676)",
+      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-026-676",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Leeds City Council (25 028 927)",
+      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-028-927",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Surrey County Council (25 029 128)",
+      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-029-128",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Leeds City Council (25 029 462)",
+      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-029-462",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Milton Keynes Council (26 019 876)",
+      "url": "https://www.lgo.org.uk/decisions/education/school-transport/26-019-876",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "Bournemouth, Christchurch and Poole Council (25 019 557)",
+      "url": "https://www.lgo.org.uk/decisions/education/alternative-provision/25-019-557",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-education",
+      "title": "London Borough of Southwark (25 020 866)",
+      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-020-866",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "London Borough of Hackney (25 026 338)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/local-welfare-payments/25-026-338",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "London Borough of Newham (25 031 476)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-476",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "City of Bradford Metropolitan District Council (26 000 461)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-000-461",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "Great Yarmouth Borough Council (26 010 995)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-010-995",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "Durham County Council (26 021 170)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-021-170",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "Oxford City Council (25 023 201)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/other/25-023-201",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "Birmingham City Council (26 000 215)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/housing-benefit-and-council-tax-benefit/26-000-215",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "Dudley Metropolitan Borough Council (26 000 505)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-000-505",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "North Norfolk District Council (26 020 202)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/other/26-020-202",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-09T21:59:02.976Z",
+      "source_id": "lgsco-benefits",
+      "title": "Torbay Council (26 020 775)",
+      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-020-775",
+      "reason": "no-ai-keyword",
       "signals": {
         "priority": [],
         "ai": [],

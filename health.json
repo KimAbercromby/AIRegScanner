@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-08T19:16:10.461Z",
+  "run_at": "2026-12-09T21:59:02.976Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -236,7 +236,7 @@
       "status": "ok",
       "http_status": 200,
       "items_seen": 1,
-      "items_kept": 0,
+      "items_kept": 1,
       "items_discarded": 0
     },
     {
@@ -456,10 +456,10 @@
   "register_review_overdue": false,
   "summary": {
     "added": 0,
-    "changed": 0,
+    "changed": 1,
     "absorbed": 0,
-    "discarded": 17,
+    "discarded": 72,
     "retired": 0,
-    "unreviewed": 2
+    "unreviewed": 3
   }
 }
