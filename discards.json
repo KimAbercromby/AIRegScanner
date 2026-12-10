@@ -2,469 +2,6 @@
   "note": "Items considered and rejected by the relevance gate. Retained so the gate can be audited.",
   "entries": [
     {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Housing supply: net additional dwellings",
-      "url": "https://www.gov.uk/government/collections/net-supply-of-housing",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Housing supply: net additional dwellings, England: 2025 to 2026",
-      "url": "https://www.gov.uk/government/statistics/housing-supply-net-additional-dwellings-england-2025-to-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Tables on homelessness",
-      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "English Housing Survey",
-      "url": "https://www.gov.uk/government/collections/english-housing-survey",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Statutory homelessness in England: April to June 2026",
-      "url": "https://www.gov.uk/government/statistics/statutory-homelessness-in-england-april-to-june-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local authorities",
-          "statutory"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-mhclg",
-      "title": "Planning Skills and Capacity Survey 2026",
-      "url": "https://www.gov.uk/government/publications/planning-skills-and-capacity-survey-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-ofsted",
-      "title": "Ofsted Audit and Risk Assurance Committee minutes",
-      "url": "https://www.gov.uk/government/publications/ofsted-audit-committee-minutes",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "assurance",
-          "risk"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "govuk-dsit-legacy",
-      "title": "Economic Estimates: Digital Sector Regional Gross Value Added (2010 to 2024)",
-      "url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-regional-gross-value-added-2010-to-2024",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Wandsworth (26 002 194)",
-      "url": "https://www.lgo.org.uk/decisions/housing/council-house-sales-and-leaseholders/26-002-194",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-housing",
-      "title": "Crawley Borough Council (26 005 243)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/26-005-243",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Sutton (25 026 634)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-026-634",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Barnet (25 028 210)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-028-210",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-housing",
-      "title": "Leicester City Council (26 008 314)",
-      "url": "https://www.lgo.org.uk/decisions/housing/council-house-sales-and-leaseholders/26-008-314",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Peterborough City Council (26 010 445)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/transport/26-010-445",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Wokingham Borough Council (26 017 157)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-017-157",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-education",
-      "title": "Royal Borough of Greenwich (25 027 581)",
-      "url": "https://www.lgo.org.uk/decisions/education/other/25-027-581",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-education",
-      "title": "Hertfordshire County Council (25 028 055)",
-      "url": "https://www.lgo.org.uk/decisions/education/other/25-028-055",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Hackney (26 017 398)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/housing-benefit-and-council-tax-benefit/26-017-398",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-procurement-regs-2024",
-      "title": "The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 effect on The Procurement Regulations 2024",
-      "url": "http://www.legislation.gov.uk/id/uksi/2024/692",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-26T17:29:46.883Z",
-      "source_id": "statute-procurement-regs-2024",
-      "title": "The Secretaries of State for Business, Innovation, Science and Trade and for Digital, Culture, Media and Sport and the Chancellor of the Duchy of Lancaster Order 2026 effect on The Procurement Regulations 2024",
-      "url": "http://www.legislation.gov.uk/id/uksi/2024/692",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "The Persistent Organic Pollutants (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1257/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "The Children (Prescribed Orders - Jersey) (England) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1252/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "The Visitor Levy (Amendment of Returns and Miscellaneous Amendment) (Scotland) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/355/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": null,
-      "url": "http://www.legislation.gov.uk/wsi/2026/146/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": null,
-      "url": "http://www.legislation.gov.uk/wsi/2026/145/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": null,
-      "url": "http://www.legislation.gov.uk/wsi/2026/143/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "The English Devolution and Community Empowerment Act 2026 (Commencement No. 6 and Transitional Provisions and Saving) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1242/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "The Terrorism Prevention and Investigation Measures Act 2011 (Continuation) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1245/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "risk"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "Correction Slip",
-      "url": "http://www.legislation.gov.uk/uksi/2026/794/pdfs/uksics_20260794_en_001.pdf",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "Correction slip",
-      "url": "http://www.legislation.gov.uk/ssi/2026/287/pdfs/ssics_20260287_en_001.pdf",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "legislation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "The Bankruptcy and Attachment (Miscellaneous Amendment) (Scotland) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/356/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "legislation-new",
-      "title": "The Administrative and Financial Provisions (2026 Act) (Commencement) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/203/2026-11-24",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "govuk-mhclg",
-      "title": "Rough sleeping data framework, July to September 2026",
-      "url": "https://www.gov.uk/government/publications/rough-sleeping-data-framework-july-to-september-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "govuk-mhclg",
-      "title": "Rough Sleeping Programme",
-      "url": "https://www.gov.uk/government/publications/rough-sleeping-programme",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "guidance"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-27T17:11:08.130Z",
-      "source_id": "lga-guidance",
-      "title": "Red flags in procurement, supplier and contract management: A guide for councillors",
-      "url": "https://www.local.gov.uk/publications/red-flags-procurement-supplier-and-contract-management-guide-councillors",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Aviation Security (Instructors, Training Providers and Validators) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1255/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "law",
-          "regulation",
-          "security"
-        ]
-      }
-    },
-    {
       "run_at": "2026-11-30T19:55:02.190Z",
       "source_id": "legislation-new",
       "title": "The Aviation Security (Smaller Aerodromes) Order 2026",
@@ -6740,6 +6277,505 @@
         "priority": [],
         "ai": [],
         "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Financial Services and Markets Act 2023 (Digital Securities Sandbox) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1302/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Child Trust Funds (Amendment) (No. 2) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1303/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) (Amendment) (No. 2) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1294/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Electoral Commission (Limit on Public Awareness Expenditure) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1295/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The International Fund for Agricultural Development (Thirteenth Replenishment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1314/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Electronic Monitoring (Responsible Persons) (Miscellaneous) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1310/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "compliance",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Excise Duties (Surcharges or Rebates) (Hydrocarbon Oils etc.) Order 2022 (Continuation) and Consequential Amendments Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1299/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The International Claims Commission for Ukraine (Immunities and Privileges) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1309/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "legal"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Education (Inspectors of Education and Training in Wales) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1308/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Local Elections (Northern Ireland) (Uprating Election Expenses) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1307/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "law"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Voter Identification (Amendment of List of Specified Documents) (Local Elections) (Northern Ireland) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1306/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Private Residential Tenancies (Joint Tenancies) (Scotland) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/ssi/2026/370/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Individual Savings Account (Amendment) (No. 4) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1298/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Land Reform (Scotland) Act 2025 (Commencement No. 2 and Transitory Provision) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/ssi/2026/368/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "bill",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Crime and Policing Act 2026 (Commencement No. 6) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1297/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Seed Marketing (Amendment) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/218/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Dilapidation (2026 Act) (Commencement) Order (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/217/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/216/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/215/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "Correction Slip",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1274/pdfs/uksics_20261274_en_001.pdf",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "legislation",
+          "regulation",
+          "security"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The Access to the Countryside (Coastal Margin) (Weybourne to Hunstanton) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1300/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "legislation-new",
+      "title": "The REACH (Amendment) (No. 3) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1285/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-gds",
+      "title": "DfT: AI Consultation Analysis Tool (CAT)",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dft-ai-consultation-analysis-tool-cat",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-gds",
+      "title": "Reformed funding models for digital delivery",
+      "url": "https://www.gov.uk/guidance/reformed-funding-models-for-digital-delivery",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "accountability"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Two more areas take the next step towards reorganisation",
+      "url": "https://www.gov.uk/government/news/two-more-areas-take-the-next-step-towards-reorganisation",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Local government reorganisation: Policy and programme updates",
+      "url": "https://www.gov.uk/government/collections/local-government-reorganisation-policy-and-programme-updates",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Local government reorganisation: list of programme announcements",
+      "url": "https://www.gov.uk/guidance/local-government-reorganisation-list-of-programme-announcements",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Essex, Southend-on-Sea and Thurrock: Local government reorganisation",
+      "url": "https://www.gov.uk/government/collections/essex-southend-on-sea-and-thurrock-local-government-reorganisation",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Local government reorganisation in Essex, Southend-on-Sea and Thurrock: further representations",
+      "url": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-essex-southend-on-sea-and-thurrock-further-representations",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Hampshire, Isle of Wight, Portsmouth and Southampton: Local government reorganisation",
+      "url": "https://www.gov.uk/government/collections/hampshire-isle-of-wight-portsmouth-and-southampton-local-government-reorganisation",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Local government reorganisation in Hampshire, Isle of Wight, Portsmouth and Southampton: further representations",
+      "url": "https://www.gov.uk/government/calls-for-evidence/local-government-reorganisation-in-hampshire-isle-of-wight-portsmouth-and-southampton-further-representations",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Local government reorganisation: minded to decision letters to council leaders 10 December 2026",
+      "url": "https://www.gov.uk/government/publications/local-government-reorganisation-minded-to-decision-letters-to-council-leaders-10-december-2026",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Local authority revenue expenditure and financing England: 2025 to 2026 – second release",
+      "url": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-2025-to-2026-second-release",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local authority"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Local authority revenue expenditure and financing England: 2024 to 2025 – final release",
+      "url": "https://www.gov.uk/government/statistics/local-authority-revenue-expenditure-and-financing-england-2024-to-2025-final-release",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local authority"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-mhclg",
+      "title": "Neighbourhood planning: financial support for local planning authorities in 2026 to 2027",
+      "url": "https://www.gov.uk/guidance/neighbourhood-planning-financial-support-for-local-planning-authorities-in-2026-to-2027",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-10T23:43:23.492Z",
+      "source_id": "govuk-dsit-legacy",
+      "title": "Commercial Innovation Hub",
+      "url": "https://www.gov.uk/guidance/commercial-innovation-hub",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "public sector"
+        ]
       }
     }
   ]
