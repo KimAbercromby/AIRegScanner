@@ -5,7 +5,7 @@
   "mapping_alignment": {
     "status": "reviewed-proposed-not-approved",
     "current_target": "downloads/AI_Governance_Toolkit_full_suite_updated.zip",
-    "archive_sha256": "00ef477b7ac00212849b82ad21785afd4c7481c94a9789cbed9b4b12bcdb6ba0",
+    "archive_sha256": "b2b9c25ebc1ade0a65c95088872d33b2e0f340002524819f7b251ce3f8b2d0f0",
     "catalogue_pin_status": "pinned-reviewed-proposed",
     "note": "Scanner review pointers now use the grouped AIG-GOV, AIG-INV, AIG-ASS, AIG-DEC, AIG-AGT, AIG-OPS and AIG-AIMS draft IDs. The archive_sha256 pins the reviewed grouped-ID ZIP, not an approved or adopted edition. These are candidate review touchpoints, not required changes, legal applicability findings, or approval. The post-adoption suite-amendment approver is unconfirmed. Historical scanner records retain their original labels and evidence."
   },
