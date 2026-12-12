@@ -3,345 +3,6 @@
   "entries": [
     {
       "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Aviation Security (Smaller Aerodromes) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1250/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Crime and Policing Act 2026 (Youth Diversion Orders: Statutory Guidance) (England and Wales) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1248/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "guidance",
-          "regulation",
-          "statutory"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Land Registration, Statutory Charges, Ground Rents and Registry of Deeds (Electronic Communications) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/206/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "statutory"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Sentencing Act 2026 (Commencement No. 7) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1249/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Taxis (Ballymoney) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/205/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Parking and Waiting Restrictions (Ballymoney) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/204/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 12) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1253/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Private Rented Sector Database Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1246/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "Correction Slip",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1149/pdfs/uksics_20261149_en_001.pdf",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Persistent Organic Pollutants (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1257/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "The Children (Prescribed Orders - Jersey) (England) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1252/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "legislation-new",
-      "title": "Correction slip",
-      "url": "http://www.legislation.gov.uk/ssi/2026/287/pdfs/ssics_20260287_en_001.pdf",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "legislation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "statute-children-2004",
-      "title": "Domestic Abuse Act 2021 effect on Children Act 2004",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2004/31",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "​​Overhauling the local audit system: from strategy to delivery​",
-      "url": "https://www.gov.uk/government/publications/overhauling-the-local-audit-system-from-strategy-to-delivery",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Addressing the local audit backlog in England: Non-compliance lists",
-      "url": "https://www.gov.uk/government/publications/addressing-the-local-audit-backlog-in-england-non-compliance-lists",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "compliance",
-          "statutory"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Local audit: account publication requirements and PSAA surplus funds",
-      "url": "https://www.gov.uk/government/consultations/local-audit-account-publication-requirements-and-psaa-surplus-funds",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "public sector"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Proposal to abolish the local government transparency code",
-      "url": "https://www.gov.uk/government/consultations/proposal-to-abolish-the-local-government-transparency-code",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local government",
-          "transparency"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Social tenants get stronger protections from unsafe homes",
-      "url": "https://www.gov.uk/government/news/social-tenants-get-stronger-protections-from-unsafe-homes",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Fire risk assessors profession",
-      "url": "https://www.gov.uk/government/consultations/fire-risk-assessors-profession",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "risk"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Pre-Action Protocol for Housing Conditions Claims: guidance for tenants",
-      "url": "https://www.gov.uk/government/publications/pre-action-protocol-for-housing-conditions-claims-guidance-for-tenants",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "guidance"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Awaab’s Law Phase 2: Guidance for social landlords",
-      "url": "https://www.gov.uk/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "guidance",
-          "law"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Awaab’s Law: Guidance for tenants in social housing",
-      "url": "https://www.gov.uk/government/publications/awaabs-law-guidance-for-tenants-in-social-housing",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "guidance",
-          "law",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Housing disrepair claims",
-      "url": "https://www.gov.uk/government/calls-for-evidence/housing-disrepair-claims",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "govuk-mhclg",
-      "title": "Electrical safety standards in the private and social rented sectors: guidance",
-      "url": "https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "guidance",
-          "local authorities",
-          "regulation",
-          "safety",
-          "standard"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
       "source_id": "statute-cdpa-1988",
       "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
       "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
@@ -6776,6 +6437,330 @@
         "governance": [
           "public sector"
         ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Environmental Permitting (England and Wales) (Amendment) (England) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1322/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The African Development Bank (Seventeenth Replenishment of the African Development Fund) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1316/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The African Development Fund (Multilateral Debt Relief Initiative) (Amendment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1317/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Code of Practice (Fair and Transparent Distribution of Tips) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1311/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "code of practice",
+          "regulation",
+          "rights",
+          "transparency"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Independent Educational Provision in England (Inspection Fees and Savings Provision) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1312/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Care Standards Act 2000 (Extension of the Application of Part 2 to Supported Accommodation and Holiday Schemes for Disabled Children) (England) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1313/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation",
+          "standard"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Magistrates’ Courts (Amendment) Rules 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1315/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1321/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The AWE Pension Scheme (Transfer of Assets) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1320/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1318/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Inquiry (Mother and Baby Institutions, Magdalene Laundries and Workhouses) and Redress Scheme Act (Northern Ireland) 2026 (Commencement) Order (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/220/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Medicines (Pharmacies) (Applications for Registration and Fees) (Amendment) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/219/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Employment Rights Act 2025 (Commencement No. 7) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1293/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Financial Services and Markets Act 2023 (Digital Securities Sandbox) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1302/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The International Fund for Agricultural Development (Thirteenth Replenishment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1314/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Seed Marketing (Amendment) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/218/2026-12-08",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Dilapidation (2026 Act) (Commencement) Order (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/217/2026-12-08",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/216/2026-12-08",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "legislation-new",
+      "title": "The Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/215/2026-12-08",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "govuk-cabinet-office",
+      "title": "A guide to connecting the Civil Service with local communities",
+      "url": "https://www.gov.uk/government/publications/a-guide-to-connecting-the-civil-service-with-local-communities",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "govuk-gds",
+      "title": "Artificial intelligence (AI) and data ethics journal club",
+      "url": "https://www.gov.uk/service-manual/communities/artificial-intelligence-ai-and-data-ethics-journal-club",
+      "reason": "ai-without-governance-impact",
+      "signals": {
+        "priority": [],
+        "ai": [
+          "artificial intelligence"
+        ],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "govuk-mhclg",
+      "title": "Urgent Crown Development application: Manston Initial Triage and Processing Centre, Reception Centre and Training Facility",
+      "url": "https://www.gov.uk/guidance/urgent-crown-development-application-manston-initial-triage-and-processing-centre-reception-centre-and-training-facility",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "govuk-mhclg",
+      "title": "Create or update a local plan using the new system",
+      "url": "https://www.gov.uk/government/collections/create-or-update-a-local-plan-using-the-new-system",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "ico-news",
+      "title": "Skip to main content",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
       }
     }
   ]

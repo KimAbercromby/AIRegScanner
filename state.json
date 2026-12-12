@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-10T23:43:23.492Z",
+  "last_run": "2026-12-12T00:07:26.131Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -10536,10 +10536,10 @@
       "discard_reason": "no-ai-keyword"
     },
     "ico-news::https://ico.org.uk/about-the-ico/media-centre/": {
-      "hash": "949b7d1de6074426",
+      "hash": "c87e4d32654e6029",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-09-24T08:44:12.869Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "no-ai-keyword"
     },
@@ -29544,10 +29544,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-mhclg::/government/collections/create-or-update-a-local-plan-using-the-new-system": {
-      "hash": "c96f744fda7cca01",
+      "hash": "7ecd66ff5273f1c4",
       "body": null,
       "first_seen": "2026-10-02T07:15:56.239Z",
-      "last_changed": "2026-12-03T08:37:58.842Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -43360,10 +43360,10 @@
       "discard_reason": "no-ai-keyword"
     },
     "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1302": {
-      "hash": "6893c49727892762",
+      "hash": "aa7f38541f967cbc",
       "body": null,
       "first_seen": "2026-12-10T23:43:23.492Z",
-      "last_changed": "2026-12-10T23:43:23.492Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -43392,10 +43392,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1314": {
-      "hash": "6b5e00e81c72ba70",
+      "hash": "436209820bd95a7b",
       "body": null,
       "first_seen": "2026-12-10T23:43:23.492Z",
-      "last_changed": "2026-12-10T23:43:23.492Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -43480,34 +43480,34 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/218": {
-      "hash": "447a5141edf1ee5f",
+      "hash": "fb9d607a166346ae",
       "body": null,
       "first_seen": "2026-12-10T23:43:23.492Z",
-      "last_changed": "2026-12-10T23:43:23.492Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/217": {
-      "hash": "a4be292eb7850ffc",
+      "hash": "9732addd901fe695",
       "body": null,
       "first_seen": "2026-12-10T23:43:23.492Z",
-      "last_changed": "2026-12-10T23:43:23.492Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/216": {
-      "hash": "ab89ce2a0046f5da",
+      "hash": "b8db2b45e377f18f",
       "body": null,
       "first_seen": "2026-12-10T23:43:23.492Z",
-      "last_changed": "2026-12-10T23:43:23.492Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/215": {
-      "hash": "eef3b0fe1bfcfd82",
+      "hash": "5e514c7c945450ab",
       "body": null,
       "first_seen": "2026-12-10T23:43:23.492Z",
-      "last_changed": "2026-12-10T23:43:23.492Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -43596,6 +43596,134 @@
       "body": null,
       "first_seen": "2026-12-10T23:43:23.492Z",
       "last_changed": "2026-12-10T23:43:23.492Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1322": {
+      "hash": "81d26cb244c6f2e4",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1316": {
+      "hash": "269849f635fc72b2",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1317": {
+      "hash": "20010619d8092e24",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1311": {
+      "hash": "93246674f37c4094",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1312": {
+      "hash": "9f83c9f07c0de4b8",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1313": {
+      "hash": "5d9d565f5ff6527f",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1315": {
+      "hash": "31fd813776621d0a",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1321": {
+      "hash": "0d2441b573e6ea18",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1320": {
+      "hash": "4ca0a414e03bd993",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1318": {
+      "hash": "a2f62115b359c561",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/220": {
+      "hash": "57815ee1a56db877",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/219": {
+      "hash": "f345c52bdf47396b",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1293": {
+      "hash": "4a4a4f55adb78c18",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-cabinet-office::/government/publications/a-guide-to-connecting-the-civil-service-with-local-communities": {
+      "hash": "5a4ad73558395a3c",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-gds::/service-manual/communities/artificial-intelligence-ai-and-data-ethics-journal-club": {
+      "hash": "5f3bb50e22d7654d",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "ai-without-governance-impact"
+    },
+    "govuk-mhclg::/guidance/urgent-crown-development-application-manston-initial-triage-and-processing-centre-reception-centre-and-training-facility": {
+      "hash": "d6858f022cd0f900",
+      "body": null,
+      "first_seen": "2026-12-12T00:07:26.131Z",
+      "last_changed": "2026-12-12T00:07:26.131Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     }

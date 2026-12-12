@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-10T23:43:23.492Z",
+  "run_at": "2026-12-12T00:07:26.131Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -225,11 +225,12 @@
     },
     {
       "id": "ico-news",
-      "status": "ok",
+      "status": "ok-but-reduced",
       "http_status": 200,
-      "items_seen": 29,
+      "items_seen": 1,
       "items_kept": 0,
-      "items_discarded": 26
+      "items_discarded": 1,
+      "note": "Returned 1 items against a recent median of 29. Check the endpoint has not changed shape."
     },
     {
       "id": "nist-ai-rmf",
@@ -432,33 +433,14 @@
       "items_discarded": 10
     }
   ],
-  "rejects": [
-    {
-      "source": "ico-news",
-      "reason": "domain-not-allowed",
-      "url": "https://www.linkedin.com/company/information-commissions-office-ico",
-      "title": "LinkedIn"
-    },
-    {
-      "source": "ico-news",
-      "reason": "domain-not-allowed",
-      "url": "http://facebook.com/ICOnews",
-      "title": "Facebook"
-    },
-    {
-      "source": "ico-news",
-      "reason": "domain-not-allowed",
-      "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-      "title": "Open Government Licence v3.0"
-    }
-  ],
+  "rejects": [],
   "register_review_due": "2026-12-12",
-  "register_review_overdue": false,
+  "register_review_overdue": true,
   "summary": {
     "added": 0,
     "changed": 0,
     "absorbed": 0,
-    "discarded": 36,
+    "discarded": 24,
     "retired": 0,
     "unreviewed": 3
   }
