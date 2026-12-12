@@ -4,34 +4,6 @@
     {
       "run_at": "2026-11-30T19:55:02.190Z",
       "source_id": "statute-cdpa-1988",
-      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "statute-cdpa-1988",
-      "title": "Intellectual Property Act 2014 effect on Copyright, Designs and Patents Act 1988",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-11-30T19:55:02.190Z",
-      "source_id": "statute-cdpa-1988",
       "title": "Intellectual Property Act 2014 effect on Copyright, Designs and Patents Act 1988",
       "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
       "reason": "no-ai-governance-signal",
@@ -6753,6 +6725,32 @@
     },
     {
       "run_at": "2026-12-12T00:07:26.131Z",
+      "source_id": "ico-news",
+      "title": "Skip to main content",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-12T22:53:48.026Z",
+      "source_id": "statute-procurement-2023",
+      "title": "Pension Schemes Act 2026 effect on Procurement Act 2023",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2023/54",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-12T22:53:48.026Z",
       "source_id": "ico-news",
       "title": "Skip to main content",
       "url": "https://ico.org.uk/about-the-ico/media-centre/",
