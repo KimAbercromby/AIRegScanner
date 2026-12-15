@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-13T22:32:04.990Z",
+  "last_run": "2026-12-15T03:08:15.741Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -34512,10 +34512,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-mhclg::/guidance/register-your-rental-property-service-guidance-for-landlords": {
-      "hash": "36252539c1109fba",
+      "hash": "0773e54cd01c1111",
       "body": null,
       "first_seen": "2026-10-29T13:54:58.819Z",
-      "last_changed": "2026-10-30T13:47:17.174Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -42776,10 +42776,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-mhclg::/government/publications/community-led-housing-pre-development-fund-grant-competition-prospectus": {
-      "hash": "70559d2f0a818d6a",
+      "hash": "e86a7e37e7e05a8b",
       "body": null,
       "first_seen": "2026-12-08T19:16:10.461Z",
-      "last_changed": "2026-12-08T19:16:10.461Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -43724,6 +43724,206 @@
       "body": null,
       "first_seen": "2026-12-12T00:07:26.131Z",
       "last_changed": "2026-12-12T00:07:26.131Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1327": {
+      "hash": "d2d44700d377d402",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1330": {
+      "hash": "b7c188de4fab69bd",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1328": {
+      "hash": "e183567a37aacdcb",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1324": {
+      "hash": "ca512e793459c021",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1326": {
+      "hash": "a31f8d18777d25ab",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1325": {
+      "hash": "af9e528fab0b8865",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1329": {
+      "hash": "7956c3faf96c69f8",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/372": {
+      "hash": "c987f438b2af7517",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/371": {
+      "hash": "d7a8d5b201edf920",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1304": {
+      "hash": "4a5a60d8684619e5",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/223": {
+      "hash": "6cbe7564179ea66d",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/221": {
+      "hash": "779a1f0db560b9bc",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/222": {
+      "hash": "44f141e9301fc17c",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "outside-uk-legislation-scope"
+    },
+    "govuk-mhclg::/government/publications/register-your-rental-property-third-party-privacy-notice": {
+      "hash": "d52e6bc3acd285a0",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/register-your-rental-property-associated-party-privacy-notice": {
+      "hash": "4b346d9a763a281c",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/register-your-rental-property-landlord-privacy-notice": {
+      "hash": "d683bf5e781a99da",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/register-your-rental-property-letting-agent-privacy-notice": {
+      "hash": "806e54ea6b821b2e",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/eligible-legal-costs-business-rates-guidance-for-local-authorities": {
+      "hash": "5bec877bd6211169",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/consultations/local-government-pensions-scheme-technical-consultation-on-draft-regulations": {
+      "hash": "a8ba5f338407e549",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/consultations/local-government-pension-scheme-in-england-and-wales-scheme-improvements-access-and-protections": {
+      "hash": "447bba2e27f8ad42",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/consultations/interim-contribution-reviews-in-the-local-government-pension-scheme": {
+      "hash": "b3a9cddd0e2e381a",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/community-led-housing-pre-development-fund-privacy-notice": {
+      "hash": "cb562c20c6986e6d",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/inter-faith-week-competition": {
+      "hash": "9f11db8a3140d199",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/inter-faith-week-competition-privacy-notice": {
+      "hash": "3aa519c6c2f74bfc",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/guidance/ending-homelessness-in-communities-fund-round-2-prospectus": {
+      "hash": "664360b6a99a2a18",
+      "body": null,
+      "first_seen": "2026-12-15T03:08:15.741Z",
+      "last_changed": "2026-12-15T03:08:15.741Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     }
