@@ -1,7 +1,7 @@
 {
   "framework_map_version": "0.3",
   "target_playbook_version": "Proposed grouped-ID suite, AI Governance Toolkit full suite (interim; unversioned; not approved)",
-  "reviewed_edition_sha256": "a98ce130f2b594b1b2c7757e2c0d918f13771f13345f29d6579156204edc4f8e",
+  "reviewed_edition_sha256": "3d293f47c0c185e1e16d03342b10335a13cc7395fdbe8627de16ce916240790c",
   "playbook_anchor": "Draft crosswalk to the playbook's regulatory landscape and monitoring commitments. This is a scanner-source map only; it is not an approved Council register, legal applicability decision, assurance state, or record of a Council decision.",
   "note": "expectation governs scanner monitoring only. must-watch means a source is expected for monitoring; reference means a source may be retained for context. live/dark/gap is computed from sources.json verification_status and says nothing about legal applicability, compliance, approval, or action required. Every system and tier still needs case-specific screening by the responsible owners. 23 Oct 2026: the §2.5 procurement and central-government guidance items were refreshed to the Playbook 19.9.23 wording ahead of a full re-pin of this map and mappings.json to suite v3.9.11.",
   "proposed_relationship_pointer": {
@@ -724,8 +724,19 @@
       "expectation": "must-watch",
       "watched_by": [],
       "note": "Voluntary technical guidance for agentic runtime controls, reference only. No change feed configured; check the OWASP GenAI Security Project page at revision cycles."
+    },
+    {
+      "ref": "REQ-062",
+      "item": "A playbook for agentic AI in local government (Local Government Association, 9 October 2026)",
+      "kind": "sector-guidance",
+      "expectation": "must-watch",
+      "watched_by": [
+        "lga-guidance"
+      ],
+      "source_alignment": "proxy",
+      "note": "Sector guidance for councils, not statutory. The lga-guidance source watches the LGA publications list (it found this playbook as REG-1429), not this page, so it is a proxy, not a direct URL match. The LGA says it will update the playbook."
     }
   ],
-  "register_anchor": "Public-safe scanner crosswalk validated against a sanitized snapshot of the 61 stable REQ IDs in proposed AIG-AIMS-05, names and public source URLs (public rows only), with relevant public URLs in AIG-AIMS-13. REQ identifiers are unchanged by artefact renumbering. Internal Council requirement names, links, owners and statuses are deliberately withheld. This map is for publisher monitoring, not an authoritative register, applicability decision, approval, or ISO conformity assessment.",
+  "register_anchor": "Public-safe scanner crosswalk validated against a sanitized snapshot of the 62 stable REQ IDs in proposed AIG-AIMS-05, names and public source URLs (public rows only), with relevant public URLs in AIG-AIMS-13. REQ identifiers are unchanged by artefact renumbering. Internal Council requirement names, links, owners and statuses are deliberately withheld. This map is for publisher monitoring, not an authoritative register, applicability decision, approval, or ISO conformity assessment.",
   "target_register": "Proposed AIG-AIMS-05 references; source map checked against sanitized AIG-AIMS-05/AIG-AIMS-13 public-source snapshot"
 }
