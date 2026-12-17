@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T17:45:19.263Z",
+  "run_at": "2026-12-17T13:56:59.703Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -89,7 +89,7 @@
       "http_status": 200,
       "items_seen": 100,
       "items_kept": 0,
-      "items_discarded": 23
+      "items_discarded": 24
     },
     {
       "id": "statute-procurement-2023",
@@ -185,11 +185,10 @@
     },
     {
       "id": "lgsco-housing",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 10,
-      "items_kept": 0,
-      "items_discarded": 10
+      "status": "error",
+      "error": "fetch failed",
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "lgsco-adult-care",
@@ -457,7 +456,7 @@
     "added": 0,
     "changed": 0,
     "absorbed": 0,
-    "discarded": 85,
+    "discarded": 19,
     "retired": 0,
     "unreviewed": 3
   }
