@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-17T13:56:59.703Z",
+  "run_at": "2026-12-18T13:36:06.909Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -33,7 +33,7 @@
       "http_status": 200,
       "items_seen": 100,
       "items_kept": 0,
-      "items_discarded": 0
+      "items_discarded": 2
     },
     {
       "id": "statute-duaa-2025",
@@ -185,10 +185,11 @@
     },
     {
       "id": "lgsco-housing",
-      "status": "error",
-      "error": "fetch failed",
-      "items_seen": 0,
-      "items_kept": 0
+      "status": "ok",
+      "http_status": 200,
+      "items_seen": 10,
+      "items_kept": 0,
+      "items_discarded": 10
     },
     {
       "id": "lgsco-adult-care",
@@ -224,11 +225,10 @@
     },
     {
       "id": "ico-news",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 29,
-      "items_kept": 0,
-      "items_discarded": 26
+      "status": "http-error",
+      "http_status": 403,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "nist-ai-rmf",
@@ -391,11 +391,10 @@
     },
     {
       "id": "statute-pida-1998",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 10,
-      "items_kept": 0,
-      "items_discarded": 10
+      "status": "error",
+      "error": "This operation was aborted",
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-mca-2005",
@@ -430,33 +429,14 @@
       "items_discarded": 10
     }
   ],
-  "rejects": [
-    {
-      "source": "ico-news",
-      "reason": "domain-not-allowed",
-      "url": "https://www.linkedin.com/company/information-commissions-office-ico",
-      "title": "LinkedIn"
-    },
-    {
-      "source": "ico-news",
-      "reason": "domain-not-allowed",
-      "url": "http://facebook.com/ICOnews",
-      "title": "Facebook"
-    },
-    {
-      "source": "ico-news",
-      "reason": "domain-not-allowed",
-      "url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-      "title": "Open Government Licence v3.0"
-    }
-  ],
+  "rejects": [],
   "register_review_due": "2026-12-12",
   "register_review_overdue": true,
   "summary": {
     "added": 0,
     "changed": 0,
     "absorbed": 0,
-    "discarded": 19,
+    "discarded": 64,
     "retired": 0,
     "unreviewed": 3
   }
