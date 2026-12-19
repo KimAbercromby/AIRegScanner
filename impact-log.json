@@ -76676,7 +76676,117 @@
           ]
         }
       }
+    },
+    {
+      "record_id": "REG-1560",
+      "event": "changed",
+      "source_id": "govuk-dsit-legacy",
+      "publisher": "Department for Science, Innovation and Technology (dissolved 21 July 2026)",
+      "tier": 2,
+      "title": "Data Use and Access Act 2025: plans for commencement",
+      "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "date_published": "2026-12-18T17:15:17Z",
+      "date_in_force": null,
+      "date_retrieved": "2026-12-19T12:55:09.640Z",
+      "content_hash": "29f1aed37619dbfc",
+      "body_hash": null,
+      "previous_body_hash": null,
+      "topics": [
+        "adm-article-22"
+      ],
+      "current_awareness": false,
+      "reference_only": false,
+      "affects_sections": [
+        "2.5",
+        "4.6.1",
+        "4.7.7"
+      ],
+      "affects_artefacts": [
+        "AIG-ASS-05 Data Protection Impact Assessment",
+        "AIG-DEC-03 Governance Decision Record",
+        "AIG-OPS-04 AI Contestability and Redress Control"
+      ],
+      "review_flags": [],
+      "status": "unreviewed",
+      "issue_number": 900,
+      "decision": null,
+      "decision_valid": null,
+      "reviewed_by": null,
+      "reviewed_by_role": null,
+      "reviewed_at": null,
+      "outcome": null,
+      "commencement_alerts": [],
+      "generated": null,
+      "relevance": {
+        "level": "focused",
+        "reason": "priority-framework",
+        "signals": {
+          "priority": [
+            "data (use and access) act"
+          ],
+          "ai": [],
+          "governance": [
+            "act 20"
+          ]
+        }
+      }
+    },
+    {
+      "record_id": "REG-1561",
+      "event": "content-revised",
+      "source_id": "nist-ai-rmf",
+      "publisher": "NIST (National Institute of Standards and Technology)",
+      "tier": 3,
+      "title": "NIST AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "date_published": null,
+      "date_in_force": null,
+      "date_retrieved": "2026-12-19T12:55:09.640Z",
+      "content_hash": "4418db8cea99d1b6",
+      "body_hash": "4de3742bec65766b",
+      "previous_body_hash": "b133433347e639b2",
+      "topics": [
+        "standards"
+      ],
+      "current_awareness": false,
+      "reference_only": false,
+      "affects_sections": [
+        "3.12",
+        "D.2",
+        "D.4"
+      ],
+      "affects_artefacts": [
+        "AIG-AIMS-05 AIMS Applicable Requirements and Change Register",
+        "AIG-AIMS-06 AIMS Clause Conformity Register",
+        "AIG-AIMS-12 AIMS Clause Level Crosswalk"
+      ],
+      "review_flags": [],
+      "status": "unreviewed",
+      "issue_number": 901,
+      "decision": null,
+      "decision_valid": null,
+      "reviewed_by": null,
+      "reviewed_by_role": null,
+      "reviewed_at": null,
+      "outcome": null,
+      "commencement_alerts": [],
+      "generated": null,
+      "relevance": {
+        "level": "focused",
+        "reason": "priority-framework",
+        "signals": {
+          "priority": [
+            "nist ai risk management framework"
+          ],
+          "ai": [],
+          "governance": [
+            "assurance",
+            "governance",
+            "risk"
+          ]
+        }
+      }
     }
   ],
-  "next_record_id": 1560
+  "next_record_id": 1562
 }

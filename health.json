@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-18T13:36:06.909Z",
+  "run_at": "2026-12-19T12:55:09.640Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -144,7 +144,7 @@
       "status": "ok",
       "http_status": 200,
       "items_seen": 50,
-      "items_kept": 0,
+      "items_kept": 1,
       "items_discarded": 47
     },
     {
@@ -235,7 +235,7 @@
       "status": "ok",
       "http_status": 200,
       "items_seen": 1,
-      "items_kept": 0,
+      "items_kept": 1,
       "items_discarded": 0
     },
     {
@@ -391,10 +391,11 @@
     },
     {
       "id": "statute-pida-1998",
-      "status": "error",
-      "error": "This operation was aborted",
-      "items_seen": 0,
-      "items_kept": 0
+      "status": "ok",
+      "http_status": 200,
+      "items_seen": 10,
+      "items_kept": 0,
+      "items_discarded": 10
     },
     {
       "id": "statute-mca-2005",
@@ -434,10 +435,10 @@
   "register_review_overdue": true,
   "summary": {
     "added": 0,
-    "changed": 0,
+    "changed": 2,
     "absorbed": 0,
-    "discarded": 64,
+    "discarded": 70,
     "retired": 0,
-    "unreviewed": 3
+    "unreviewed": 5
   }
 }

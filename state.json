@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-18T13:36:06.909Z",
+  "last_run": "2026-12-19T12:55:09.640Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -428,10 +428,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-220fba20d389a55c": {
-      "hash": "3c91adc94e278b4f",
+      "hash": "f5a5389ffb929562",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -444,226 +444,226 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-6159368b7983d9fe": {
-      "hash": "f71fb16eca0dfac2",
+      "hash": "d944359e07deee2a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-31T13:15:47.722Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-e8e20cd84899cf49": {
-      "hash": "5557908292f7f9ec",
+      "hash": "326a03508e695aa9",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-31T13:15:47.722Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-e7f4339d084fe6d3": {
-      "hash": "f71fb16eca0dfac2",
+      "hash": "d944359e07deee2a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-31T13:15:47.722Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-79b9a5b23b8ff386": {
-      "hash": "83505aec05b13f3a",
+      "hash": "d944359e07deee2a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-16T19:11:25.290Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-45b24a491a1c22b7": {
-      "hash": "83505aec05b13f3a",
+      "hash": "d944359e07deee2a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-16T19:11:25.290Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-da3f3cda542b8aa3": {
-      "hash": "1f61ea8d23c97cfc",
+      "hash": "dbcb133c73582551",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-16T19:11:25.290Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-c5f49ef67436327e": {
-      "hash": "83505aec05b13f3a",
+      "hash": "d944359e07deee2a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-16T19:11:25.290Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-c0613434379e700a": {
-      "hash": "83505aec05b13f3a",
+      "hash": "d944359e07deee2a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-16T19:11:25.290Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-7b0f4dadd62b7f7f": {
-      "hash": "f71fb16eca0dfac2",
+      "hash": "d944359e07deee2a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-31T13:15:47.722Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-f3a236ca4c2963c0": {
-      "hash": "83505aec05b13f3a",
+      "hash": "d944359e07deee2a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-16T19:11:25.290Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-247cf83f67a8ecc2": {
-      "hash": "a908a0aadb90db60",
+      "hash": "58c7ae3a17acc15a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-16T19:11:25.290Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-1028c499ca2da35f": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-e1a8c4a3959ce81d": {
-      "hash": "bead31d812a0911b",
+      "hash": "d8ca1e466a2d0f02",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-83384bf851c93fd3": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-943bb670575b8da7": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-4325589e3bceb2d4": {
-      "hash": "d861cf0b8f3e8c55",
+      "hash": "ae59e8b9a4a85878",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-6dbe4c7d29eba474": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-6bffdc31b8ec16b4": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-254a74fefd066752": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-fad6d8f32546df82": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-9269336bf1b9ff66": {
-      "hash": "d861cf0b8f3e8c55",
+      "hash": "ae59e8b9a4a85878",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-34511ef27ec10538": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-671129ed38a7e3d8": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-3ad44e83a4c36a2e": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-bc515f1056bf48c8": {
-      "hash": "d861cf0b8f3e8c55",
+      "hash": "ae59e8b9a4a85878",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-5ed088cfbbb41dd9": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-1b3a1ae8fbc395d6": {
-      "hash": "d861cf0b8f3e8c55",
+      "hash": "ae59e8b9a4a85878",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-73a86733da5f4233": {
-      "hash": "84a0d5e84fcede89",
+      "hash": "dbaab0447900329c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -772,10 +772,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-equality-2010::effect-d6295be67046caca": {
-      "hash": "f1a78017ebffa522",
+      "hash": "8bef64f7025b103c",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-24T11:49:17.634Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -4235,34 +4235,34 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-feb7df5eb75e77ea": {
-      "hash": "70101627ec1ebb13",
+      "hash": "62ce2e75a9fd71ae",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-12T15:44:19.767Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-6cd4e5e8e8f0e6f5": {
-      "hash": "be32f973cbda866e",
+      "hash": "46790ed141525a52",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-12T15:44:19.767Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-99150c22ccfb2174": {
-      "hash": "945f6539a90e7fab",
+      "hash": "5f017477d35140f6",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-12T15:44:19.767Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-61c9038994150392": {
-      "hash": "945f6539a90e7fab",
+      "hash": "5f017477d35140f6",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-12T15:44:19.767Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -4355,50 +4355,50 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-94a825956bb4c815": {
-      "hash": "c92a053705e4e00b",
+      "hash": "4cf09b55142ebc04",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-cc5f40e509d01c36": {
-      "hash": "8adb3b6d41f120be",
+      "hash": "11420c5e6d1a526a",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-ee55db1a1e1b9ffc": {
-      "hash": "bbe7531a1b334ede",
+      "hash": "6426960d1ca0a487",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-87319c160c29a670": {
-      "hash": "bbe7531a1b334ede",
+      "hash": "6426960d1ca0a487",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-3d9ab7695f3946dc": {
-      "hash": "bbe7531a1b334ede",
+      "hash": "6426960d1ca0a487",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-19282d20d3a74f84": {
-      "hash": "2662f255b61f5f3e",
+      "hash": "266bf79eb60bd851",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -4499,90 +4499,90 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-db14bfed7c418767": {
-      "hash": "6484d12cbb96a20f",
+      "hash": "8b573d46641e9f79",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-6c5817b0150c3621": {
-      "hash": "6484d12cbb96a20f",
+      "hash": "8b573d46641e9f79",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-9e1ccce83ac94010": {
-      "hash": "6484d12cbb96a20f",
+      "hash": "8b573d46641e9f79",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-4b66d4fb16b7b6fa": {
-      "hash": "2df8e92c35d1d7e9",
+      "hash": "debf71483b5e6133",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-09dd99d9ade04cad": {
-      "hash": "2df8e92c35d1d7e9",
+      "hash": "debf71483b5e6133",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-c49008b397e9287f": {
-      "hash": "2df8e92c35d1d7e9",
+      "hash": "debf71483b5e6133",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-d395b2a7dd734ce7": {
-      "hash": "6484d12cbb96a20f",
+      "hash": "8b573d46641e9f79",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-560c00408b03fbb4": {
-      "hash": "2df8e92c35d1d7e9",
+      "hash": "debf71483b5e6133",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-5a4d7d02b0ff8297": {
-      "hash": "5defee0c515bea81",
+      "hash": "3009815bc76e9b25",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-aad7bf8b419141f4": {
-      "hash": "5defee0c515bea81",
+      "hash": "3009815bc76e9b25",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-1989::effect-4683cb2aa8e2385e": {
-      "hash": "2df8e92c35d1d7e9",
+      "hash": "debf71483b5e6133",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-11-01T13:59:52.068Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -9477,10 +9477,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-ofsted::/government/publications/risk-assessment-methodology-initial-teacher-education": {
-      "hash": "71385c3e5c8d38bc",
+      "hash": "bf7884ce984b5bdf",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-07-28T06:51:04.633Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -10809,9 +10809,9 @@
     },
     "nist-ai-rmf::https://www.nist.gov/itl/ai-risk-management-framework": {
       "hash": "4418db8cea99d1b6",
-      "body": "b133433347e639b2",
+      "body": "4de3742bec65766b",
       "first_seen": "2026-07-28T20:50:00.275Z",
-      "last_changed": "2026-12-09T21:59:02.976Z"
+      "last_changed": "2026-12-19T12:55:09.640Z"
     },
     "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/266": {
       "hash": "516ec3d3764ad571",
@@ -24356,90 +24356,90 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-8561174fb4552840": {
-      "hash": "3b1886927a9d3c12",
+      "hash": "7a57ced4c9dd28b9",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-586ff2464c354890": {
-      "hash": "0af3af85712e8bc4",
+      "hash": "287bb58cd153c563",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-9b283a03c2b78da4": {
-      "hash": "0af3af85712e8bc4",
+      "hash": "287bb58cd153c563",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-abb29bd72b9a4dae": {
-      "hash": "11039fe6331e72df",
+      "hash": "f5a60a893bf5cbce",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-452146e84e25e3cb": {
-      "hash": "25ff4e98e4ba833e",
+      "hash": "d673a40ac41545e1",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-769c38868acaa382": {
-      "hash": "25ff4e98e4ba833e",
+      "hash": "d673a40ac41545e1",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-51afce002f4e9a84": {
-      "hash": "25ff4e98e4ba833e",
+      "hash": "d673a40ac41545e1",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-15d58093d52b62a5": {
-      "hash": "0af3af85712e8bc4",
+      "hash": "287bb58cd153c563",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-6a36259ceb1d136b": {
-      "hash": "0af3af85712e8bc4",
+      "hash": "287bb58cd153c563",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-830bce6aa7dbd9c7": {
-      "hash": "0af3af85712e8bc4",
+      "hash": "287bb58cd153c563",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-pofa-2012::effect-6d99587269e7374f": {
-      "hash": "0af3af85712e8bc4",
+      "hash": "287bb58cd153c563",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-12-04T15:37:59.466Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -32078,10 +32078,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-dsit-legacy::/guidance/data-use-and-access-act-2025-plans-for-commencement": {
-      "hash": "0ccab9a2f23a58ce",
+      "hash": "29f1aed37619dbfc",
       "body": null,
       "first_seen": "2026-10-12T16:26:25.222Z",
-      "last_changed": "2026-10-12T16:26:25.222Z"
+      "last_changed": "2026-12-19T12:55:09.640Z"
     },
     "legislation-new::http://www.legislation.gov.uk/id/nisr/2026/177": {
       "hash": "a4bf81cd95f893af",
@@ -39802,10 +39802,10 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "govuk-mhclg::/government/publications/planning-skills-and-capacity-survey-2026": {
-      "hash": "8d9a4fcb7f8cf1c1",
+      "hash": "03c6f11f961df95e",
       "body": null,
       "first_seen": "2026-11-25T17:46:25.957Z",
-      "last_changed": "2026-11-26T17:29:46.883Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -45156,6 +45156,54 @@
       "body": null,
       "first_seen": "2026-12-18T13:36:06.909Z",
       "last_changed": "2026-12-18T13:36:06.909Z",
+      "discarded": true,
+      "discard_reason": "no-ai-keyword"
+    },
+    "govuk-cabinet-office::/algorithmic-transparency-records/office-for-national-statistics-survey-assist": {
+      "hash": "c5128d728ffd556e",
+      "body": null,
+      "first_seen": "2026-12-19T12:55:09.640Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
+      "discarded": true,
+      "discard_reason": "ai-without-governance-impact"
+    },
+    "govuk-gds::/algorithmic-transparency-records/office-for-national-statistics-survey-assist": {
+      "hash": "c5128d728ffd556e",
+      "body": null,
+      "first_seen": "2026-12-19T12:55:09.640Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
+      "discarded": true,
+      "discard_reason": "ai-without-governance-impact"
+    },
+    "govuk-mhclg::/government/publications/systems-wide-evaluation-of-homelessness-and-rough-sleeping": {
+      "hash": "0041525323de3be2",
+      "body": null,
+      "first_seen": "2026-12-19T12:55:09.640Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/contractual-control-agreements": {
+      "hash": "8a9aa911052e0243",
+      "body": null,
+      "first_seen": "2026-12-19T12:55:09.640Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-dsit-legacy::/algorithmic-transparency-records/office-for-national-statistics-survey-assist": {
+      "hash": "c5128d728ffd556e",
+      "body": null,
+      "first_seen": "2026-12-19T12:55:09.640Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
+      "discarded": true,
+      "discard_reason": "ai-without-governance-impact"
+    },
+    "lga-guidance::https://www.local.gov.uk/publications/it-and-legacy-systems-survey-survey-local-councils": {
+      "hash": "5da5d864fad66d1a",
+      "body": null,
+      "first_seen": "2026-12-19T12:55:09.640Z",
+      "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-keyword"
     }

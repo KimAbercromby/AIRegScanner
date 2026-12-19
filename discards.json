@@ -2,972 +2,6 @@
   "note": "Items considered and rejected by the relevance gate. Retained so the gate can be audited.",
   "entries": [
     {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Central Bedfordshire Council (25 025 196)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-025-196",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Cumberland Council (26 019 095)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/fostering/26-019-095",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "Brighton & Hove City Council (25 023 137)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-023-137",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Kent County Council (26 020 344)",
-      "url": "https://www.lgo.org.uk/decisions/education/school-transport/26-020-344",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Royal Borough of Windsor and Maidenhead Council (25 017 849)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-017-849",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Cornwall Council (25 020 047)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-020-047",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Buckinghamshire Council (25 015 112)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-015-112",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Swindon Borough Council (26 016 317)",
-      "url": "https://www.lgo.org.uk/decisions/education/school-admissions/26-016-317",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Sunderland City Council (25 025 411)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-025-411",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "West Sussex County Council (25 018 603)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-018-603",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Somerset Council (25 010 951)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-010-951",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Hampshire County Council (25 014 106)",
-      "url": "https://www.lgo.org.uk/decisions/education/special-educational-needs/25-014-106",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-education",
-      "title": "Durham County Council (25 016 679)",
-      "url": "https://www.lgo.org.uk/decisions/education/school-transport/25-016-679",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Brent (26 020 051)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax-support/26-020-051",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Enfield (26 020 367)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-020-367",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "Dudley Metropolitan Borough Council (26 020 381)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-020-381",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Waltham Forest (26 020 396)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-020-396",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "North West Leicestershire District Council (26 020 422)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-020-422",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "Salford City Council (26 022 026)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/26-022-026",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Croydon (25 019 394)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-019-394",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "London Borough of Lambeth (25 031 610)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-610",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "Spelthorne Borough Council (25 031 668)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/council-tax/25-031-668",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-03T08:37:58.842Z",
-      "source_id": "lgsco-benefits",
-      "title": "Middlesbrough Borough Council (26 000 219)",
-      "url": "https://www.lgo.org.uk/decisions/benefits-and-tax/other/26-000-219",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Separation of Waste (England) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1269/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The HGV Speed Limit (Variation) (Scotland) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/366/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Marine Licensing (Notices Appeals) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1270/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Conservation of Salmon (Scotland) Amendment Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/365/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Seed Potatoes (Scotland) Amendment Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/364/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Razor Clams (Prohibition on Fishing and Landing) (Scotland) Revocation Order 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/363/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Sea Fishing (Technical Measures) (Amendment) (Scotland) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/362/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "law",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Shellfish Gathering (Conservation) (No.2) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/207/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/211/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1268/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Common Organisation of the Markets in Agricultural Products (Marketing Standards and Organic Products) (Transitional Provisions) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1267/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "legislation",
-          "regulation",
-          "standard"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The National Health Service Superannuation and Pension Schemes (Miscellaneous Amendment) (Scotland) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/360/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "Act of Adjournal (Criminal Procedure Rules 1996 Amendment) (Criminal Justice Modernisation and Abusive Domestic Behaviour Reviews (Scotland) Act 2025) (Amendment) 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/358/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "legislation-new",
-      "title": "The Qualifications Scotland and His Majesty’s Chief Inspector of Education in Scotland (Miscellaneous Listings) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/361/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "equality",
-          "public authorities",
-          "regulation",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-equality-2010",
-      "title": "English Devolution and Community Empowerment Act 2026 effect on Equality Act 2010",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-children-1989",
-      "title": "Sentencing Act 2026 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-children-1989",
-      "title": "Sentencing Act 2026 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-children-1989",
-      "title": "Sentencing Act 2026 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-children-1989",
-      "title": "Sentencing Act 2026 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-children-1989",
-      "title": "Sentencing Act 2026 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-children-1989",
-      "title": "Crime and Policing Act 2026 effect on Children Act 1989",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
       "run_at": "2026-12-04T15:37:59.466Z",
       "source_id": "statute-housing-1996",
       "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
@@ -6673,6 +5707,992 @@
       "source_id": "statute-dea-2017",
       "title": "Media Act 2024 effect on Digital Economy Act 2017",
       "url": "http://www.legislation.gov.uk/id/ukpga/2017/30",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Media Act 2024 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-equality-2010",
+      "title": "Employment Rights Act 2025 effect on Equality Act 2010",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2010/15",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Sentencing Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Sentencing Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Sentencing Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Sentencing Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Sentencing Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Crime and Policing Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Children’s Wellbeing and Schools Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Children’s Wellbeing and Schools Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Children’s Wellbeing and Schools Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Children’s Wellbeing and Schools Act 2026 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-children-1989",
+      "title": "Victims and Prisoners Act 2024 effect on Children Act 1989",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1989/41",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "govuk-cabinet-office",
+      "title": "Office for National Statistics: Survey Assist",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/office-for-national-statistics-survey-assist",
+      "reason": "ai-without-governance-impact",
+      "signals": {
+        "priority": [],
+        "ai": [
+          "machine learning"
+        ],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "govuk-gds",
+      "title": "Office for National Statistics: Survey Assist",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/office-for-national-statistics-survey-assist",
+      "reason": "ai-without-governance-impact",
+      "signals": {
+        "priority": [],
+        "ai": [
+          "machine learning"
+        ],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "govuk-mhclg",
+      "title": "Systems-wide evaluation of homelessness and rough sleeping",
+      "url": "https://www.gov.uk/government/publications/systems-wide-evaluation-of-homelessness-and-rough-sleeping",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "govuk-mhclg",
+      "title": "Planning Skills and Capacity Survey 2026",
+      "url": "https://www.gov.uk/government/publications/planning-skills-and-capacity-survey-2026",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "govuk-mhclg",
+      "title": "Contractual control agreements",
+      "url": "https://www.gov.uk/government/publications/contractual-control-agreements",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "govuk-ofsted",
+      "title": "Risk assessment methodology: initial teacher education",
+      "url": "https://www.gov.uk/government/publications/risk-assessment-methodology-initial-teacher-education",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "risk"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "govuk-dsit-legacy",
+      "title": "Office for National Statistics: Survey Assist",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/office-for-national-statistics-survey-assist",
+      "reason": "ai-without-governance-impact",
+      "signals": {
+        "priority": [],
+        "ai": [
+          "machine learning"
+        ],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "lga-guidance",
+      "title": "IT and Legacy Systems Survey Survey of Local Councils",
+      "url": "https://www.local.gov.uk/publications/it-and-legacy-systems-survey-survey-local-councils",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-19T12:55:09.640Z",
+      "source_id": "statute-pofa-2012",
+      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
       "reason": "no-ai-governance-signal",
       "signals": {
         "priority": [],
