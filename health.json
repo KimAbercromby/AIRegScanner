@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-19T12:55:09.640Z",
+  "run_at": "2026-12-20T13:00:09.637Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -144,7 +144,7 @@
       "status": "ok",
       "http_status": 200,
       "items_seen": 50,
-      "items_kept": 1,
+      "items_kept": 0,
       "items_discarded": 47
     },
     {
@@ -235,7 +235,7 @@
       "status": "ok",
       "http_status": 200,
       "items_seen": 1,
-      "items_kept": 1,
+      "items_kept": 0,
       "items_discarded": 0
     },
     {
@@ -431,13 +431,13 @@
     }
   ],
   "rejects": [],
-  "register_review_due": "2026-12-12",
-  "register_review_overdue": true,
+  "register_review_due": "2027-03-15",
+  "register_review_overdue": false,
   "summary": {
     "added": 0,
-    "changed": 2,
+    "changed": 0,
     "absorbed": 0,
-    "discarded": 70,
+    "discarded": 13,
     "retired": 0,
     "unreviewed": 5
   }

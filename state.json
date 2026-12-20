@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-19T12:55:09.640Z",
+  "last_run": "2026-12-20T13:00:09.637Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -7259,10 +7259,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-1cf8b2dcc4178481": {
-      "hash": "7e2f4573a52afb9b",
+      "hash": "9c76f04821387b03",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -7315,10 +7315,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-53ddffb51cee0b57": {
-      "hash": "7e2f4573a52afb9b",
+      "hash": "9c76f04821387b03",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -12710,66 +12710,66 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-4afd74e81d5ee449": {
-      "hash": "7e2f4573a52afb9b",
+      "hash": "9c76f04821387b03",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-6ae0c753cfc0008e": {
-      "hash": "7e2f4573a52afb9b",
+      "hash": "9c76f04821387b03",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-b06355cab5ea3e1f": {
-      "hash": "7e2f4573a52afb9b",
+      "hash": "9c76f04821387b03",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-4793f29f3940e44d": {
-      "hash": "374d92db8e1e0a4a",
+      "hash": "7a120002a0b0cd0f",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-943fff692593de87": {
-      "hash": "1c4f2ebe03115ab6",
+      "hash": "9ef5ac4c07520abf",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-75a92284330baf37": {
-      "hash": "1c4f2ebe03115ab6",
+      "hash": "9ef5ac4c07520abf",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-21d646166471e7e2": {
-      "hash": "1c4f2ebe03115ab6",
+      "hash": "9ef5ac4c07520abf",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-4f37e75f81b66eb7": {
-      "hash": "374d92db8e1e0a4a",
+      "hash": "7a120002a0b0cd0f",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -34056,18 +34056,18 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "statute-procurement-2023::effect-7462878af04b23cc": {
-      "hash": "78572e9295752336",
+      "hash": "077449b8c25acb13",
       "body": null,
       "first_seen": "2026-10-27T12:56:24.982Z",
-      "last_changed": "2026-10-27T12:56:24.982Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-procurement-2023::effect-134e11aabbafd5b7": {
-      "hash": "78572e9295752336",
+      "hash": "077449b8c25acb13",
       "body": null,
       "first_seen": "2026-10-27T12:56:24.982Z",
-      "last_changed": "2026-10-27T12:56:24.982Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -45080,10 +45080,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "legislation-new::http://www.legislation.gov.uk/id/ssi/2026/378": {
-      "hash": "339a589649ba34a1",
+      "hash": "56fd8cf3b03e5757",
       "body": null,
       "first_seen": "2026-12-18T13:36:06.909Z",
-      "last_changed": "2026-12-18T13:36:06.909Z",
+      "last_changed": "2026-12-20T13:00:09.637Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
