@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-20T13:00:09.637Z",
+  "last_run": "2026-12-21T16:33:51.328Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -4971,10 +4971,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-children-2004::effect-33358e933d4f082c": {
-      "hash": "6fdeefad3f10b39e",
+      "hash": "28aae1154598120b",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-25T12:18:27.578Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -6731,10 +6731,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-foia-2000::effect-49b0e988d89f7707": {
-      "hash": "427125f9ec154483",
+      "hash": "ddf83738d66a6582",
       "body": null,
       "first_seen": "2026-07-28T06:51:04.633Z",
-      "last_changed": "2026-10-27T12:56:24.982Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -16202,10 +16202,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-lga-1999::effect-16e2c8cd1f898972": {
-      "hash": "81c24c9255278d31",
+      "hash": "0fb649df3fd12dec",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-27T12:56:24.982Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -22764,10 +22764,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-ripa-2000::effect-d6e754cdfb27c294": {
-      "hash": "3ac40402259ebe83",
+      "hash": "132a416833d06326",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-20T12:30:00.041Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -25338,10 +25338,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "statute-hswa-1974::effect-79d00674098e344e": {
-      "hash": "a214e24184efa257",
+      "hash": "48f4b55bcb26bc52",
       "body": null,
       "first_seen": "2026-09-24T08:44:12.869Z",
-      "last_changed": "2026-10-27T12:56:24.982Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -33176,10 +33176,10 @@
       "discard_reason": "no-ai-governance-signal"
     },
     "govuk-mhclg::/government/publications/private-parking-code-of-practice": {
-      "hash": "cfd7a80f48b7fa20",
+      "hash": "9ef1bd38b3a665c2",
       "body": null,
       "first_seen": "2026-10-20T12:30:00.041Z",
-      "last_changed": "2026-12-03T08:37:58.842Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     },
@@ -44760,10 +44760,10 @@
       "discard_reason": "outside-uk-legislation-scope"
     },
     "legislation-new::http://www.legislation.gov.uk/id/wsi/2026/151": {
-      "hash": "65c87a3e717e7ccc",
+      "hash": "8e946181b098506e",
       "body": null,
       "first_seen": "2026-12-18T13:36:06.909Z",
-      "last_changed": "2026-12-18T13:36:06.909Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
       "discarded": true,
       "discard_reason": "outside-uk-legislation-scope"
     },
@@ -45206,6 +45206,54 @@
       "last_changed": "2026-12-19T12:55:09.640Z",
       "discarded": true,
       "discard_reason": "no-ai-keyword"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1377": {
+      "hash": "b47a235fda546ad7",
+      "body": null,
+      "first_seen": "2026-12-21T16:33:51.328Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1376": {
+      "hash": "9f6d24a99f95a6d7",
+      "body": null,
+      "first_seen": "2026-12-21T16:33:51.328Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/id/uksi/2026/1366": {
+      "hash": "90824862ddce1fd0",
+      "body": null,
+      "first_seen": "2026-12-21T16:33:51.328Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/publications/tenancy-deposit-protection-privacy-notice": {
+      "hash": "d0892b4375d00038",
+      "body": null,
+      "first_seen": "2026-12-21T16:33:51.328Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "govuk-mhclg::/government/news/driving-home-for-christmas-new-parking-rules-take-effect": {
+      "hash": "9c71806302a4817a",
+      "body": null,
+      "first_seen": "2026-12-21T16:33:51.328Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "statute-dmcc-2024::effect-9197491531525fd2": {
+      "hash": "68877881dcdc0885",
+      "body": null,
+      "first_seen": "2026-12-21T16:33:51.328Z",
+      "last_changed": "2026-12-21T16:33:51.328Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
     }
   }
 }

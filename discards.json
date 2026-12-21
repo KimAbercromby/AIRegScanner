@@ -3,186 +3,6 @@
   "entries": [
     {
       "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-housing-1996",
-      "title": "Renters’ Rights Act 2025 effect on Housing Act 1996",
-      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "Grants Professional Standard",
-      "url": "https://www.gov.uk/government/publications/grants-professional-standard",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "public sector",
-          "standard"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "DESNZ: Find ways to save energy in your home",
-      "url": "https://www.gov.uk/algorithmic-transparency-records/desnz-find-ways-to-save-energy-in-your-home",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
-      "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "HMPPS: Assisted Intelligence Sanitisation",
-      "url": "https://www.gov.uk/algorithmic-transparency-records/hmpps-assisted-intelligence-sanitisation",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-gds",
-      "title": "DESNZ: Warm Homes: Local Grant",
-      "url": "https://www.gov.uk/algorithmic-transparency-records/desnz-warm-homes-local-grant",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "guidance",
-          "local authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-gds",
-      "title": "DESNZ: Find ways to save energy in your home",
-      "url": "https://www.gov.uk/algorithmic-transparency-records/desnz-find-ways-to-save-energy-in-your-home",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-gds",
-      "title": "DCMS: Structured Information From Text (SIFT)",
-      "url": "https://www.gov.uk/algorithmic-transparency-records/dcms-structured-information-from-text-sift",
-      "reason": "ai-without-governance-impact",
-      "signals": {
-        "priority": [],
-        "ai": [
-          "generative ai",
-          "human-in-the-loop"
-        ],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-gds",
-      "title": "HMPPS: Assisted Intelligence Sanitisation",
-      "url": "https://www.gov.uk/algorithmic-transparency-records/hmpps-assisted-intelligence-sanitisation",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-mhclg",
-      "title": "9/2026: Movement to the Common Platform for liability orders",
-      "url": "https://www.gov.uk/government/publications/92026-movement-to-the-common-platform-for-liability-orders",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local government"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-mhclg",
-      "title": "Council tax information letter 9/2026: Movement to Common Platform for processing liability orders, and Lifelong Learning Entitlement",
-      "url": "https://www.gov.uk/government/publications/council-tax-information-letter-92026-movement-to-common-platform-for-processing-liability-orders-and-lifelong-learning-entitlement",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local authorities"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
       "source_id": "govuk-mhclg",
       "title": "Data Centre Campus, Longmarsh Green Energy, Norfolk: Section 35 Direction, Planning Act 2008",
       "url": "https://www.gov.uk/government/publications/data-centre-campus-longmarsh-green-energy-norfolk-section-35-direction-planning-act-2008",
@@ -6698,6 +6518,191 @@
         "governance": [
           "act 20",
           "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "legislation-new",
+      "title": "The Social Security (Contributions) (Isle of Man) (Amendment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1377/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "security"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "legislation-new",
+      "title": "The Adult Social Care Negotiating Body for England Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1376/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "legislation-new",
+      "title": "The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1366/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "legislation-new",
+      "title": null,
+      "url": "http://www.legislation.gov.uk/wsi/2026/151/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "statute-children-2004",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Children Act 2004",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2004/31",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "statute-foia-2000",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Freedom of Information Act 2000",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2000/36",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "govuk-mhclg",
+      "title": "Tenancy deposit protection: privacy notice",
+      "url": "https://www.gov.uk/government/publications/tenancy-deposit-protection-privacy-notice",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "data protection",
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "govuk-mhclg",
+      "title": "Driving home for Christmas? New parking rules take effect",
+      "url": "https://www.gov.uk/government/news/driving-home-for-christmas-new-parking-rules-take-effect",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "govuk-mhclg",
+      "title": "Private Parking Code of Practice",
+      "url": "https://www.gov.uk/government/publications/private-parking-code-of-practice",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "code of practice",
+          "standard"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "statute-lga-1999",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1999",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1999/27",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "statute-ripa-2000",
+      "title": "Employment Rights Act 2025 effect on Regulation of Investigatory Powers Act 2000",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2000/23",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "statute-hswa-1974",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Health and Safety at Work etc. Act 1974",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1974/37",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-21T16:33:51.328Z",
+      "source_id": "statute-dmcc-2024",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Digital Markets, Competition and Consumers Act 2024",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2024/13",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
         ]
       }
     }
