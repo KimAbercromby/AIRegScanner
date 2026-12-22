@@ -2,266 +2,6 @@
   "note": "Items considered and rejected by the relevance gate. Retained so the gate can be audited.",
   "entries": [
     {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-mhclg",
-      "title": "Data Centre Campus, Longmarsh Green Energy, Norfolk: Section 35 Direction, Planning Act 2008",
-      "url": "https://www.gov.uk/government/publications/data-centre-campus-longmarsh-green-energy-norfolk-section-35-direction-planning-act-2008",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-mhclg",
-      "title": "English Private Landlord Survey 2026: main report",
-      "url": "https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-dsit-legacy",
-      "title": "DESNZ: Find ways to save energy in your home",
-      "url": "https://www.gov.uk/algorithmic-transparency-records/desnz-find-ways-to-save-energy-in-your-home",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "govuk-dsit-legacy",
-      "title": "HMPPS: Assisted Intelligence Sanitisation",
-      "url": "https://www.gov.uk/algorithmic-transparency-records/hmpps-assisted-intelligence-sanitisation",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-ipa-2016",
-      "title": "Crime and Policing Act 2026 effect on Investigatory Powers Act 2016",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2016/25",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-ipa-2016",
-      "title": "Crime and Policing Act 2026 effect on Investigatory Powers Act 2016",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2016/25",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-04T15:37:59.466Z",
-      "source_id": "statute-pofa-2012",
-      "title": "Crime and Policing Act 2026 effect on Protection of Freedoms Act 2012",
-      "url": "http://www.legislation.gov.uk/id/ukpga/2012/9",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-05T16:03:54.163Z",
-      "source_id": "legislation-new",
-      "title": "The Manston Airport Development Consent (Amendment) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1273/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-05T16:03:54.163Z",
-      "source_id": "legislation-new",
-      "title": "The Separation of Waste (England) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1269/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
       "run_at": "2026-12-05T16:03:54.163Z",
       "source_id": "legislation-new",
       "title": "The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026",
@@ -6697,6 +6437,268 @@
       "source_id": "statute-dmcc-2024",
       "title": "Digital Markets, Competition and Consumers Act 2024 effect on Digital Markets, Competition and Consumers Act 2024",
       "url": "http://www.legislation.gov.uk/id/ukpga/2024/13",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "legislation-new",
+      "title": "The Air Navigation (Restriction of Flying) (Spring Park) (EGR1U211) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1374/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "legislation-new",
+      "title": "The Employment Rights Act 2025 (Unfair Dismissal) (Removal of Limit on Compensation) (Consequential Amendments) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1375/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "legislation",
+          "regulation",
+          "rights",
+          "statutory"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "legislation-new",
+      "title": "Correction slip",
+      "url": "http://www.legislation.gov.uk/ukpga/2026/23/pdfs/ukpgacs_20260023_en_001.pdf",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local authorities"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "legislation-new",
+      "title": "The Adult Social Care Negotiating Body for England Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1376/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "regulation",
+          "rights"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "legislation-new",
+      "title": null,
+      "url": "http://www.legislation.gov.uk/wsi/2026/150/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-housing-1996",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Housing Act 1996",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-housing-1996",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Housing Act 1996",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1996/52",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "govuk-mhclg",
+      "title": "Crown Development and Urgent Crown Development applications and decisions",
+      "url": "https://www.gov.uk/government/collections/crown-development-and-urgent-crown-development-applications-and-decisions",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "govuk-mhclg",
+      "title": "Urgent Crown Development application: RAF Wethersfield",
+      "url": "https://www.gov.uk/guidance/urgent-crown-development-application-raf-wethersfield",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "govuk-mhclg",
+      "title": "Your First Home",
+      "url": "https://www.gov.uk/government/publications/your-first-home",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "lga-guidance",
+      "title": "IT and legacy systems survey of local councils",
+      "url": "https://www.local.gov.uk/publications/it-and-legacy-systems-survey-local-councils",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "lga-guidance",
+      "title": "Care Quality Commission assessments for adult social care: A Must Know for lead members/portfolio holders",
+      "url": "https://www.local.gov.uk/publications/care-quality-commission-assessments-adult-social-care-must-know-lead-membersportfolio",
+      "reason": "no-ai-keyword",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-22T14:46:19.173Z",
+      "source_id": "statute-cdpa-1988",
+      "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
       "reason": "no-ai-governance-signal",
       "signals": {
         "priority": [],
