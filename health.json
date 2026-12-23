@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-22T14:46:19.173Z",
+  "run_at": "2026-12-23T14:37:37.819Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -185,38 +185,43 @@
     },
     {
       "id": "lgsco-housing",
-      "status": "error",
-      "error": "fetch failed",
-      "items_seen": 0,
-      "items_kept": 0
+      "status": "ok",
+      "http_status": 200,
+      "items_seen": 10,
+      "items_kept": 0,
+      "items_discarded": 10
     },
     {
       "id": "lgsco-adult-care",
-      "status": "error",
-      "error": "fetch failed",
-      "items_seen": 0,
-      "items_kept": 0
+      "status": "ok",
+      "http_status": 200,
+      "items_seen": 10,
+      "items_kept": 0,
+      "items_discarded": 10
     },
     {
       "id": "lgsco-childrens-care",
-      "status": "error",
-      "error": "fetch failed",
-      "items_seen": 0,
-      "items_kept": 0
+      "status": "ok",
+      "http_status": 200,
+      "items_seen": 10,
+      "items_kept": 0,
+      "items_discarded": 10
     },
     {
       "id": "lgsco-education",
-      "status": "error",
-      "error": "fetch failed",
-      "items_seen": 0,
-      "items_kept": 0
+      "status": "ok",
+      "http_status": 200,
+      "items_seen": 10,
+      "items_kept": 0,
+      "items_discarded": 10
     },
     {
       "id": "lgsco-benefits",
-      "status": "error",
-      "error": "fetch failed",
-      "items_seen": 0,
-      "items_kept": 0
+      "status": "ok",
+      "http_status": 200,
+      "items_seen": 10,
+      "items_kept": 0,
+      "items_discarded": 10
     },
     {
       "id": "ico-news",
@@ -432,7 +437,7 @@
     "added": 0,
     "changed": 0,
     "absorbed": 0,
-    "discarded": 19,
+    "discarded": 67,
     "retired": 0,
     "unreviewed": 5
   }

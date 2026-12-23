@@ -2,905 +2,6 @@
   "note": "Items considered and rejected by the relevance gate. Retained so the gate can be audited.",
   "entries": [
     {
-      "run_at": "2026-12-05T16:03:54.163Z",
-      "source_id": "legislation-new",
-      "title": "The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1268/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The Civil Legal Aid (Remuneration) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1280/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "law",
-          "legal",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) (Revocation) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1282/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation",
-          "statutory"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The A85 Trunk Road (Gilmerton) (30mph, 40mph and 50mph Speed Limits) Order 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/367/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The Social Security (Persons Detained in Hospital) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1274/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "legislation",
-          "regulation",
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/214/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "legislation",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The Wandsworth Road, Belfast (Abandonment) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/213/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The Prohibition of Waiting (Schools) (Amendment) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/212/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "Correction Slip",
-      "url": "http://www.legislation.gov.uk/wsi/2026/52/pdfs/wsics_20260052_en_001.pdf",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/211/2026-12-02",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The State Pension Revaluation for Transitional Pensions Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/210/2026-12-01",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "legislation-new",
-      "title": "The State Pension Debits and Credits (Revaluation) Order (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/209/2026-12-01",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "govuk-mhclg",
-      "title": "Independent review of the building safety regulatory regime: call for evidence",
-      "url": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "safety"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "lga-guidance",
-      "title": "Public mental health: A must know for councillors",
-      "url": "https://www.local.gov.uk/publications/public-mental-health-must-know-councillors",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-07T20:28:04.103Z",
-      "source_id": "lga-guidance",
-      "title": "Tackling serious violence and domestic abuse: A must know for councillors",
-      "url": "https://www.local.gov.uk/publications/tackling-serious-violence-and-domestic-abuse-must-know-councillors",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "The REACH (Amendment) (No. 3) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1285/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "The Criminal Legal Aid (Remuneration) (Amendment) (No. 3) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1287/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "legal",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "The Taxation of Property Income (Consequential Amendments) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1289/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "The Customs (Tariff and Miscellaneous Amendments) (No. 8) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1288/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": null,
-      "url": "http://www.legislation.gov.uk/wsi/2026/147/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "The Tobacco and Vapes Act 2026 (Display of Tobacco Products) (Consequential Amendments) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1281/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "The Tobacco and Vapes Act 2026 (Age Verification Defence to Underage Sales) (England and Wales) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1278/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "The Essex (Electoral Changes) (Amendment) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1276/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "local government"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "Correction Slip",
-      "url": "http://www.legislation.gov.uk/uksi/2026/439/pdfs/uksics_20260439_en_001.pdf",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "legislation-new",
-      "title": "Correction Slip",
-      "url": "http://www.legislation.gov.uk/wsi/2026/135/pdfs/wsics_20260135_en_001.pdf",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "UK Biological Security Strategy: Implementation Report, July 2025 - July 2026",
-      "url": "https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "govuk-mhclg",
-      "title": "Best Value Inspection: West Midlands Fire and Rescue Authority",
-      "url": "https://www.gov.uk/government/collections/best-value-inspection-west-midlands-fire-and-rescue-authority",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "govuk-mhclg",
-      "title": "West Midlands Fire and Rescue Authority: Best Value Inspection Report",
-      "url": "https://www.gov.uk/government/publications/west-midlands-fire-and-rescue-authority-best-value-inspection-report",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "govuk-mhclg",
-      "title": "Community-led Housing Pre-development Fund: grant competition prospectus",
-      "url": "https://www.gov.uk/government/publications/community-led-housing-pre-development-fund-grant-competition-prospectus",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "govuk-mhclg",
-      "title": "Affordable housing supply",
-      "url": "https://www.gov.uk/government/collections/affordable-housing-supply",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "govuk-mhclg",
-      "title": "Rough sleeping data framework, July to September 2026",
-      "url": "https://www.gov.uk/government/publications/rough-sleeping-data-framework-july-to-september-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-08T19:16:10.461Z",
-      "source_id": "govuk-ofsted",
-      "title": "Ofsted strategy 2026 to 2031",
-      "url": "https://www.gov.uk/government/publications/ofsted-strategy-2026-to-2031",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Access to the Countryside (Coastal Margin) (Weybourne to Hunstanton) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1300/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Lifelong Learning (Student Support) (Amendment of Fees and Awards etc.) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1292/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Local Supported Housing Strategies (Specified Date) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1290/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "oversight",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Northern Ireland Elections (Combined Polls 2027) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1296/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "legislation",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The A90 Trunk Road (Invergowrie, Dundee) (Temporary Prohibition on Use, Waiting, Loading and Unloading) Order 2026",
-      "url": "http://www.legislation.gov.uk/ssi/2026/369/made",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Data Protection Act 2018 (Competent Authorities) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1291/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "data protection",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Digital Markets, Competition and Consumers Act 2024 (Subscription Contracts) (Consequential Amendments) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1279/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "legislation",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Consumer Subscription Contracts (Cancellation and Information) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1275/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "regulation",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Wireless Telegraphy (Register) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1284/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Wireless Telegraphy (Mobile Spectrum Trading) (Amendment) Regulations 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1283/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Wireless Telegraphy (Limitation of Number of Licences) Order 2026",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1277/made",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "Correction slip",
-      "url": "http://www.legislation.gov.uk/uksi/2026/1214/pdfs/uksics_20261214_en_001.pdf",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "rights"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "Correction slip",
-      "url": "http://www.legislation.gov.uk/uksi/2026/986/pdfs/uksics_20260986_en_001.pdf",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation",
-          "safety"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "Correction slip",
-      "url": "http://www.legislation.gov.uk/uksi/2019/1397/pdfs/uksics_20191397_en_001.pdf",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/214/2026-12-03",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "act 20",
-          "legislation",
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "legislation-new",
-      "title": "The Shellfish Gathering (Conservation) (No.2) Regulations (Northern Ireland) 2026",
-      "url": "http://www.legislation.gov.uk/nisr/2026/207/2026-11-26",
-      "reason": "outside-uk-legislation-scope",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "regulation"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "Security Minister launches National Cyber Action Plan",
-      "url": "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "National Cyber Action Plan",
-      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "govuk-cabinet-office",
-      "title": "Security Minister issues Call to Action at a moment of “national reckoning” on cyber security, as government launches National Cyber Action Plan",
-      "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "security"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "govuk-mhclg",
-      "title": "Bedford Borough Council: Letter to Chief Executive (9 December 2026)",
-      "url": "https://www.gov.uk/government/publications/bedford-borough-council-letter-to-chief-executive-9-december-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "govuk-mhclg",
-      "title": "Basildon Borough Council: Letter to the Chief Executive (9 December 2026)",
-      "url": "https://www.gov.uk/government/publications/basildon-borough-council-letter-to-the-chief-executive-9-december-2026",
-      "reason": "no-ai-governance-signal",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": [
-          "statutory"
-        ]
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lga-guidance",
-      "title": "Python and R in local authorities: Guidance to support implementation",
-      "url": "https://www.local.gov.uk/publications/python-and-r-local-authorities-guidance-support-implementation",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Richmond upon Thames (25 020 433)",
-      "url": "https://www.lgo.org.uk/decisions/housing/private-housing/25-020-433",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Brent (25 021 217)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-021-217",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Lambeth (25 021 851)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-021-851",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Lambeth (25 023 108)",
-      "url": "https://www.lgo.org.uk/decisions/housing/other/25-023-108",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "City of Bradford Metropolitan District Council (25 024 638)",
-      "url": "https://www.lgo.org.uk/decisions/housing/private-housing/25-024-638",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Haringey (25 026 232)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-026-232",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "South Gloucestershire Council (25 026 336)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-026-336",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "Slough Borough Council (25 027 020)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-027-020",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "London Borough of Hounslow (25 027 436)",
-      "url": "https://www.lgo.org.uk/decisions/housing/allocations/25-027-436",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-housing",
-      "title": "Boston Borough Council (25 027 470)",
-      "url": "https://www.lgo.org.uk/decisions/housing/homelessness/25-027-470",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Wakefield Metropolitan District Council (25 011 993)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-011-993",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Somerset Council (25 012 754)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-012-754",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Bury Metropolitan Borough Council (25 027 295)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/disabled-facilities-grants/25-027-295",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
       "run_at": "2026-12-09T21:59:02.976Z",
       "source_id": "lgsco-adult-care",
       "title": "Birmingham City Council (25 028 274)",
@@ -6699,6 +5800,936 @@
       "source_id": "statute-cdpa-1988",
       "title": "Digital Markets, Competition and Consumers Act 2024 effect on Copyright, Designs and Patents Act 1988",
       "url": "http://www.legislation.gov.uk/id/ukpga/1988/48",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "legislation-new",
+      "title": "The Customs Tariff (Preferential Trade Arrangements) (Amendment) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1379/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "legislation-new",
+      "title": "The North West Scotland Trunk Roads (Temporary Prohibitions of Traffic and Overtaking and Temporary Speed Restrictions) (No. 12) Order 2026",
+      "url": "http://www.legislation.gov.uk/ssi/2026/390/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "legislation-new",
+      "title": "The South West Scotland Trunk Roads (Temporary Prohibitions of Traffic and Overtaking and Temporary Speed Restrictions) (No. 12) Order 2026",
+      "url": "http://www.legislation.gov.uk/ssi/2026/389/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "legislation-new",
+      "title": "The South East Scotland Trunk Roads (Temporary Prohibitions of Traffic and Overtaking and Temporary Speed Restrictions) (No. 12) Order 2026",
+      "url": "http://www.legislation.gov.uk/ssi/2026/387/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "legislation-new",
+      "title": "The North East Scotland Trunk Roads (Temporary Prohibitions of Traffic and Overtaking and Temporary Speed Restrictions) (No. 12) Order 2026",
+      "url": "http://www.legislation.gov.uk/ssi/2026/388/made",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "Independent review of the building safety regulatory regime: call for evidence",
+      "url": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20",
+          "safety"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "High Street Rental Auctions: Non-statutory guidance",
+      "url": "https://www.gov.uk/government/publications/high-street-rental-auctions-non-statutory-guidance",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance",
+          "local authorities",
+          "statutory"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "High Street Rental Auctions: Grants for local authorities",
+      "url": "https://www.gov.uk/government/publications/high-street-rental-auctions-grants-for-local-authorities",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local authorities"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "Derelict Buildings Fund: prospectus",
+      "url": "https://www.gov.uk/government/publications/derelict-buildings-fund-prospectus",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "guidance",
+          "local authorities"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "Building Safety Remediation: monthly data release - November 2026",
+      "url": "https://www.gov.uk/government/publications/building-safety-remediation-monthly-data-release-november-2026",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "Building Safety Remediation",
+      "url": "https://www.gov.uk/government/collections/building-safety-remediation",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "Planning applications: called-in decisions and recovered appeals",
+      "url": "https://www.gov.uk/government/collections/planning-applications-called-in-decisions-and-recovered-appeals",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "local government"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "Called-in decision: land east of Oxhey Lane, Carpenders Park, Hertfordshire (ref: 3378268 – 22 December 2026)",
+      "url": "https://www.gov.uk/government/publications/called-in-application-land-east-of-oxhey-lane-carpenders-park-hertfordshire-ref-3378268-22-december-2026",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "govuk-mhclg",
+      "title": "Mediation services in the private rented sector: research report",
+      "url": "https://www.gov.uk/government/publications/mediation-services-in-the-private-rented-sector-research-report",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-lga-1972",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Local Government Act 1972",
+      "url": "http://www.legislation.gov.uk/id/ukpga/1972/70",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-dea-2017",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Digital Economy Act 2017",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2017/30",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-dea-2017",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Digital Economy Act 2017",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2017/30",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-dea-2017",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Digital Economy Act 2017",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2017/30",
       "reason": "no-ai-governance-signal",
       "signals": {
         "priority": [],
