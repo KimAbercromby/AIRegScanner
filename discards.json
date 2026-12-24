@@ -3,90 +3,6 @@
   "entries": [
     {
       "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Birmingham City Council (25 028 274)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/residential-care/25-028-274",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Essex County Council (26 011 914)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/transport/26-011-914",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Peterborough City Council (26 015 635)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/transport/26-015-635",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Cera Care Operations Limited (26 020 489)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/other/26-020-489",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Cheshire West & Chester Council (25 018 610)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-018-610",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Telford & Wrekin Council (25 020 726)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/assessment-and-care-plan/25-020-726",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-adult-care",
-      "title": "Kent County Council (25 022 404)",
-      "url": "https://www.lgo.org.uk/decisions/adult-care-services/charging/25-022-404",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
       "source_id": "lgsco-childrens-care",
       "title": "London Borough of Bromley (25 019 239)",
       "url": "https://www.lgo.org.uk/decisions/children-s-care-services/child-protection/25-019-239",
@@ -6727,6 +6643,100 @@
     },
     {
       "run_at": "2026-12-23T14:37:37.819Z",
+      "source_id": "statute-dea-2017",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Digital Economy Act 2017",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2017/30",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-24T14:37:01.953Z",
+      "source_id": "legislation-new",
+      "title": "The Dogger Bank South East and West Offshore Wind Farms (Correction) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1378/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-24T14:37:01.953Z",
+      "source_id": "legislation-new",
+      "title": "The Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution) (Amendment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1380/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-24T14:37:01.953Z",
+      "source_id": "legislation-new",
+      "title": "The Air Navigation (Restriction of Flying) (Prohibited Places) Regulations 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1362/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-24T14:37:01.953Z",
+      "source_id": "govuk-mhclg",
+      "title": "Council tax information letter 11/2026: Household Energy Payment 2027",
+      "url": "https://www.gov.uk/government/publications/council-tax-information-letter-112026-household-energy-payment-2027",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-24T14:37:01.953Z",
+      "source_id": "statute-dea-2017",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Digital Economy Act 2017",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2017/30",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-24T14:37:01.953Z",
+      "source_id": "statute-dea-2017",
+      "title": "Levelling-up and Regeneration Act 2023 effect on Digital Economy Act 2017",
+      "url": "http://www.legislation.gov.uk/id/ukpga/2017/30",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-24T14:37:01.953Z",
       "source_id": "statute-dea-2017",
       "title": "Levelling-up and Regeneration Act 2023 effect on Digital Economy Act 2017",
       "url": "http://www.legislation.gov.uk/id/ukpga/2017/30",
