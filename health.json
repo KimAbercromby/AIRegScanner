@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-24T14:37:01.953Z",
+  "run_at": "2026-12-25T14:29:18.105Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
@@ -33,7 +33,7 @@
       "http_status": 200,
       "items_seen": 100,
       "items_kept": 0,
-      "items_discarded": 2
+      "items_discarded": 3
     },
     {
       "id": "statute-duaa-2025",
@@ -437,7 +437,7 @@
     "added": 0,
     "changed": 0,
     "absorbed": 0,
-    "discarded": 7,
+    "discarded": 4,
     "retired": 0,
     "unreviewed": 5
   }
