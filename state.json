@@ -1,6 +1,6 @@
 {
   "identity_version": 2,
-  "last_run": "2026-12-28T17:27:59.373Z",
+  "last_run": "2026-12-29T15:35:26.823Z",
   "reset_from": "pre-effectid-v1",
   "reset_at": "2026-07-27T12:04:46.105Z",
   "archived_item_count": 166,
@@ -45404,6 +45404,14 @@
       "body": null,
       "first_seen": "2026-12-24T14:37:01.953Z",
       "last_changed": "2026-12-24T14:37:01.953Z",
+      "discarded": true,
+      "discard_reason": "no-ai-governance-signal"
+    },
+    "legislation-new::http://www.legislation.gov.uk/uksi/2026/1180/pdfs/uksics_20261180_en_001.pdf": {
+      "hash": "7ddd7c8ee05aaf83",
+      "body": null,
+      "first_seen": "2026-12-29T15:35:26.823Z",
+      "last_changed": "2026-12-29T15:35:26.823Z",
       "discarded": true,
       "discard_reason": "no-ai-governance-signal"
     }

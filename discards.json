@@ -4,18 +4,6 @@
     {
       "run_at": "2026-12-09T21:59:02.976Z",
       "source_id": "lgsco-childrens-care",
-      "title": "London Borough of Enfield (26 004 285)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/fostering/26-004-285",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-childrens-care",
       "title": "Wirral Metropolitan Borough Council (26 019 128)",
       "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-019-128",
       "reason": "no-ai-keyword",
@@ -6754,6 +6742,20 @@
         "ai": [],
         "governance": [
           "act 20"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-29T15:35:26.823Z",
+      "source_id": "legislation-new",
+      "title": "Correction Slip",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1180/pdfs/uksics_20261180_en_001.pdf",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "regulation"
         ]
       }
     }
