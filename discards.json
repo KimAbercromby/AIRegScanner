@@ -4,30 +4,6 @@
     {
       "run_at": "2026-12-09T21:59:02.976Z",
       "source_id": "lgsco-childrens-care",
-      "title": "Wirral Metropolitan Borough Council (26 019 128)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/other/26-019-128",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-childrens-care",
-      "title": "London Borough of Hammersmith & Fulham (26 020 572)",
-      "url": "https://www.lgo.org.uk/decisions/children-s-care-services/looked-after-children/26-020-572",
-      "reason": "no-ai-keyword",
-      "signals": {
-        "priority": [],
-        "ai": [],
-        "governance": []
-      }
-    },
-    {
-      "run_at": "2026-12-09T21:59:02.976Z",
-      "source_id": "lgsco-childrens-care",
       "title": "Westminster City Council (25 017 597)",
       "url": "https://www.lgo.org.uk/decisions/children-s-care-services/disabled-children/25-017-597",
       "reason": "no-ai-keyword",
@@ -6755,6 +6731,33 @@
         "priority": [],
         "ai": [],
         "governance": [
+          "regulation"
+        ]
+      }
+    },
+    {
+      "run_at": "2026-12-30T14:51:38.159Z",
+      "source_id": "legislation-new",
+      "title": "The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026",
+      "url": "http://www.legislation.gov.uk/uksi/2026/1366/made",
+      "reason": "no-ai-governance-signal",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": []
+      }
+    },
+    {
+      "run_at": "2026-12-30T14:51:38.159Z",
+      "source_id": "legislation-new",
+      "title": "The Waste (Fees and Charges) (Amendment No.2) Regulations (Northern Ireland) 2026",
+      "url": "http://www.legislation.gov.uk/nisr/2026/228/2026-12-15",
+      "reason": "outside-uk-legislation-scope",
+      "signals": {
+        "priority": [],
+        "ai": [],
+        "governance": [
+          "legislation",
           "regulation"
         ]
       }
