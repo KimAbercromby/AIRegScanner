@@ -1,103 +1,91 @@
 {
-  "run_at": "2026-12-31T15:01:36.236Z",
+  "run_at": "2027-01-01T15:32:37.040Z",
   "register_version": "1.0",
   "mode": "normal",
   "sources": [
     {
       "id": "legislation-new",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 50,
-      "items_kept": 0,
-      "items_discarded": 50
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "legislation-search-ai-title",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 2,
-      "items_kept": 0,
-      "items_discarded": 1
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-equality-2010",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 98
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-dpa-2018",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 3
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-duaa-2025",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 0
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-hra-1998",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 88,
-      "items_kept": 0,
-      "items_discarded": 88
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-care-2014",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-children-1989",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-children-2004",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-housing-1996",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-foia-2000",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 24
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-procurement-2023",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "govuk-cabinet-office",
@@ -185,11 +173,10 @@
     },
     {
       "id": "lgsco-housing",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 10,
-      "items_kept": 0,
-      "items_discarded": 10
+      "status": "error",
+      "error": "fetch failed",
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "lgsco-adult-care",
@@ -247,171 +234,150 @@
     },
     {
       "id": "statute-pecr-2003",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 31
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-accessibility-2018",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 40,
-      "items_kept": 0,
-      "items_discarded": 40
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-eir-2004",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 41,
-      "items_kept": 0,
-      "items_discarded": 30
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-lga-1972",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-lga-1999",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-procurement-regs-2024",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-pcr-2015",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-social-value-2012",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 35,
-      "items_kept": 0,
-      "items_discarded": 35
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-dea-2017",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 78
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-psi-reuse-2015",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 8,
-      "items_kept": 0,
-      "items_discarded": 2
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-cdpa-1988",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-db-regs-1997",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 89,
-      "items_kept": 0,
-      "items_discarded": 89
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-cma-1990",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-nis-2018",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 64
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-ripa-2000",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 92
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-ipa-2016",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 84
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-pofa-2012",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 97
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-hswa-1974",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-pida-1998",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 10,
-      "items_kept": 0,
-      "items_discarded": 10
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-mca-2005",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 100
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "statute-dmcc-2024",
-      "status": "ok",
-      "http_status": 200,
-      "items_seen": 100,
-      "items_kept": 0,
-      "items_discarded": 97
+      "status": "http-error",
+      "http_status": 503,
+      "items_seen": 0,
+      "items_kept": 0
     },
     {
       "id": "news-gds-ai",
