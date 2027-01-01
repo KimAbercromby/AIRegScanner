@@ -1,7 +1,7 @@
 {
   "framework_map_version": "0.3",
   "target_playbook_version": "Proposed grouped-ID suite, AI Governance Toolkit full suite (interim; unversioned; not approved)",
-  "reviewed_edition_sha256": "8eae17ef33fadf427055cfef74a6bcd5414d3a15adf911f356f8828ff92d2c76",
+  "reviewed_edition_sha256": "035688c7f54ca82016018de5708a37aff9193588bc8d616759a588b190b375be",
   "playbook_anchor": "Draft crosswalk to the playbook's regulatory landscape and monitoring commitments. This is a scanner-source map only; it is not an approved Council register, legal applicability decision, assurance state, or record of a Council decision.",
   "note": "expectation governs scanner monitoring only. must-watch means a source is expected for monitoring; reference means a source may be retained for context. live/dark/gap is computed from sources.json verification_status and says nothing about legal applicability, compliance, approval, or action required. Every system and tier still needs case-specific screening by the responsible owners. The §2.5 procurement and central-government guidance items follow the current Playbook §2.5 wording.",
   "proposed_relationship_pointer": {
